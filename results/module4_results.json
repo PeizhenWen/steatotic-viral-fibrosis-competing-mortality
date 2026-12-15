@@ -1,0 +1,3181 @@
+{
+  "generated_utc": "2026-12-13T22:08:09Z",
+  "who": {
+    "n_countries_any_2000plus_both_causes": 126,
+    "n_countries_late_ge2015": 116,
+    "n_countries_paired_early_and_late": 86,
+    "mort_rows_scanned": 5500112,
+    "mort_rows_excluded_unmappable_frmat": 1354,
+    "country_years_excluded_missing_pop": 12,
+    "paired_summary": {
+      "cirrhosis_pct_change_median": -23.707249029984965,
+      "cirrhosis_pct_change_iqr": [
+        -44.75712338923002,
+        9.508631762738434
+      ],
+      "cirrhosis_n_increasing": 26,
+      "cirrhosis_n_decreasing": 60,
+      "liver_cancer_pct_change_median": -1.9531191152535192,
+      "liver_cancer_pct_change_iqr": [
+        -21.651358228269284,
+        27.547932959234906
+      ],
+      "liver_cancer_n_increasing": 41,
+      "liver_cancer_n_decreasing": 45,
+      "spearman_late_cirrhosis_vs_liver_cancer": {
+        "rho": 0.43774706354073306,
+        "p": 2.4996093837476807e-05,
+        "n": 86
+      },
+      "spearman_pct_change_cirrhosis_vs_liver_cancer": {
+        "rho": 0.2912118496155479,
+        "p": 0.006522341065544386,
+        "n": 86
+      }
+    },
+    "all_late_countries_spearman": {
+      "rho": 0.39251143658939763,
+      "p": 1.3131043312888071e-05,
+      "n": 116
+    },
+    "hcc_c220_share_of_c22": {
+      "n_countries_with_c220_ge2015": 101,
+      "hcc_deaths": 398488.0,
+      "c22_deaths": 909038.0,
+      "hcc_share_pct": 43.83623126865984
+    },
+    "usa": {
+      "years_covered": "2000-2023",
+      "n_years": 24,
+      "first_year": {
+        "year": 2000,
+        "cirrhosis_asdr": 7.487576482336531,
+        "ald_cirrhosis_asdr": 3.6685819351299216,
+        "non_ald_cirrhosis_asdr": 3.8189945472066102,
+        "liver_cancer_asdr": 3.3284386753041786,
+        "hcc_c220_asdr": 1.4558102107921458,
+        "cirrhosis_deaths": 26112.0,
+        "ald_cirrhosis_deaths": 12109.0,
+        "liver_cancer_deaths": 12916.0,
+        "hcc_c220_deaths": 5389.0
+      },
+      "latest_year": {
+        "year": 2023,
+        "cirrhosis_asdr": 10.250718130191522,
+        "ald_cirrhosis_asdr": 6.18080729096108,
+        "non_ald_cirrhosis_asdr": 4.069910839230442,
+        "liver_cancer_asdr": 4.6041960465190455,
+        "hcc_c220_asdr": 1.9666203191687843,
+        "cirrhosis_deaths": 52165.0,
+        "ald_cirrhosis_deaths": 28632.0,
+        "liver_cancer_deaths": 29911.0,
+        "hcc_c220_deaths": 12757.0
+      },
+      "cirrhosis_2017_2019_mean_asdr": 8.842526499981306,
+      "cirrhosis_2020_latest_mean_asdr": 10.868616090687825,
+      "ald_2017_2019_mean_asdr": 5.131807344309635,
+      "ald_2020_latest_mean_asdr": 6.710349827188116,
+      "liver_cancer_2017_2019_mean_asdr": 4.824358210502123,
+      "liver_cancer_2020_latest_mean_asdr": 4.638117739363259,
+      "hcc_2017_2019_mean_asdr": 2.073509430224153,
+      "hcc_2020_latest_mean_asdr": 1.9863499348113194,
+      "series": [
+        {
+          "year": 2000,
+          "cirrhosis_asdr": 7.487576482336531,
+          "ald_cirrhosis_asdr": 3.6685819351299216,
+          "non_ald_cirrhosis_asdr": 3.8189945472066102,
+          "liver_cancer_asdr": 3.3284386753041786,
+          "hcc_c220_asdr": 1.4558102107921458,
+          "cirrhosis_deaths": 26112.0,
+          "ald_cirrhosis_deaths": 12109.0,
+          "liver_cancer_deaths": 12916.0,
+          "hcc_c220_deaths": 5389.0
+        },
+        {
+          "year": 2001,
+          "cirrhosis_asdr": 7.447651325417756,
+          "ald_cirrhosis_asdr": 3.606265803890085,
+          "non_ald_cirrhosis_asdr": 3.841385521527671,
+          "liver_cancer_asdr": 3.366129180708992,
+          "hcc_c220_asdr": 1.4446174755297034,
+          "cirrhosis_deaths": 26568.0,
+          "ald_cirrhosis_deaths": 12207.0,
+          "liver_cancer_deaths": 13351.0,
+          "hcc_c220_deaths": 5443.0
+        },
+        {
+          "year": 2002,
+          "cirrhosis_asdr": 7.324676868203031,
+          "ald_cirrhosis_asdr": 3.499797497041043,
+          "non_ald_cirrhosis_asdr": 3.8248793711619884,
+          "liver_cancer_asdr": 3.484239675964473,
+          "hcc_c220_asdr": 1.4925903701274048,
+          "cirrhosis_deaths": 26723.0,
+          "ald_cirrhosis_deaths": 12121.0,
+          "liver_cancer_deaths": 14047.0,
+          "hcc_c220_deaths": 5734.0
+        },
+        {
+          "year": 2003,
+          "cirrhosis_asdr": 7.384486560735976,
+          "ald_cirrhosis_asdr": 3.511445007721382,
+          "non_ald_cirrhosis_asdr": 3.873041553014594,
+          "liver_cancer_asdr": 3.594015046176469,
+          "hcc_c220_asdr": 1.5666123045061386,
+          "cirrhosis_deaths": 27359.0,
+          "ald_cirrhosis_deaths": 12360.0,
+          "liver_cancer_deaths": 14706.0,
+          "hcc_c220_deaths": 6137.0
+        },
+        {
+          "year": 2004,
+          "cirrhosis_asdr": 7.121692514309725,
+          "ald_cirrhosis_asdr": 3.490275989911431,
+          "non_ald_cirrhosis_asdr": 3.6314165243982957,
+          "liver_cancer_asdr": 3.6890368153816073,
+          "hcc_c220_asdr": 1.575081473784933,
+          "cirrhosis_deaths": 26894.0,
+          "ald_cirrhosis_deaths": 12548.0,
+          "liver_cancer_deaths": 15321.0,
+          "hcc_c220_deaths": 6254.0
+        },
+        {
+          "year": 2005,
+          "cirrhosis_asdr": 7.110468739258819,
+          "ald_cirrhosis_asdr": 3.516835865069227,
+          "non_ald_cirrhosis_asdr": 3.5936328741895913,
+          "liver_cancer_asdr": 3.7998313085341775,
+          "hcc_c220_asdr": 1.6139414580986948,
+          "cirrhosis_deaths": 27431.0,
+          "ald_cirrhosis_deaths": 12928.0,
+          "liver_cancer_deaths": 16076.0,
+          "hcc_c220_deaths": 6528.0
+        },
+        {
+          "year": 2006,
+          "cirrhosis_asdr": 6.975179689067069,
+          "ald_cirrhosis_asdr": 3.480469570100188,
+          "non_ald_cirrhosis_asdr": 3.494710118966881,
+          "liver_cancer_asdr": 3.830423353081238,
+          "hcc_c220_asdr": 1.648745222046882,
+          "cirrhosis_deaths": 27446.0,
+          "ald_cirrhosis_deaths": 13050.0,
+          "liver_cancer_deaths": 16526.0,
+          "hcc_c220_deaths": 6816.0
+        },
+        {
+          "year": 2007,
+          "cirrhosis_asdr": 7.292591405370092,
+          "ald_cirrhosis_asdr": 3.7972678633275008,
+          "non_ald_cirrhosis_asdr": 3.4953235420425908,
+          "liver_cancer_asdr": 3.9091190369631827,
+          "hcc_c220_asdr": 1.6608226147932619,
+          "cirrhosis_deaths": 29070.0,
+          "ald_cirrhosis_deaths": 14407.0,
+          "liver_cancer_deaths": 17147.0,
+          "hcc_c220_deaths": 6999.0
+        },
+        {
+          "year": 2008,
+          "cirrhosis_asdr": 7.342797394311102,
+          "ald_cirrhosis_asdr": 3.826513414733546,
+          "non_ald_cirrhosis_asdr": 3.516283979577557,
+          "liver_cancer_asdr": 4.073146574918714,
+          "hcc_c220_asdr": 1.7544177135254069,
+          "cirrhosis_deaths": 29871.0,
+          "ald_cirrhosis_deaths": 14864.0,
+          "liver_cancer_deaths": 18213.0,
+          "hcc_c220_deaths": 7568.0
+        },
+        {
+          "year": 2009,
+          "cirrhosis_asdr": 7.359468814927667,
+          "ald_cirrhosis_asdr": 3.8443715977545394,
+          "non_ald_cirrhosis_asdr": 3.5150972171731274,
+          "liver_cancer_asdr": 4.251016683477202,
+          "hcc_c220_asdr": 1.8344282725274923,
+          "cirrhosis_deaths": 30498.0,
+          "ald_cirrhosis_deaths": 15190.0,
+          "liver_cancer_deaths": 19357.0,
+          "hcc_c220_deaths": 8096.0
+        },
+        {
+          "year": 2010,
+          "cirrhosis_asdr": 7.530626300716744,
+          "ald_cirrhosis_asdr": 3.9752310261909125,
+          "non_ald_cirrhosis_asdr": 3.5553952745258313,
+          "liver_cancer_asdr": 4.346104662742989,
+          "hcc_c220_asdr": 1.871761043540782,
+          "cirrhosis_deaths": 31835.0,
+          "ald_cirrhosis_deaths": 15992.0,
+          "liver_cancer_deaths": 20313.0,
+          "hcc_c220_deaths": 8467.0
+        },
+        {
+          "year": 2011,
+          "cirrhosis_asdr": 7.771666218003641,
+          "ald_cirrhosis_asdr": 4.082545658130663,
+          "non_ald_cirrhosis_asdr": 3.6891205598729773,
+          "liver_cancer_asdr": 4.5185139856019,
+          "hcc_c220_asdr": 1.9353456368031725,
+          "cirrhosis_deaths": 33563.0,
+          "ald_cirrhosis_deaths": 16749.0,
+          "liver_cancer_deaths": 21608.0,
+          "hcc_c220_deaths": 9001.0
+        },
+        {
+          "year": 2012,
+          "cirrhosis_asdr": 7.951134001956124,
+          "ald_cirrhosis_asdr": 4.18093716536499,
+          "non_ald_cirrhosis_asdr": 3.770196836591132,
+          "liver_cancer_asdr": 4.696566892443165,
+          "hcc_c220_asdr": 1.9180112285821693,
+          "cirrhosis_deaths": 34917.0,
+          "ald_cirrhosis_deaths": 17419.0,
+          "liver_cancer_deaths": 22973.0,
+          "hcc_c220_deaths": 9136.0
+        },
+        {
+          "year": 2013,
+          "cirrhosis_asdr": 8.121577288965334,
+          "ald_cirrhosis_asdr": 4.294893760669249,
+          "non_ald_cirrhosis_asdr": 3.826683528296085,
+          "liver_cancer_asdr": 4.795335155111744,
+          "hcc_c220_asdr": 1.9521938334326656,
+          "cirrhosis_deaths": 36341.0,
+          "ald_cirrhosis_deaths": 18146.0,
+          "liver_cancer_deaths": 24032.0,
+          "hcc_c220_deaths": 9519.0
+        },
+        {
+          "year": 2014,
+          "cirrhosis_asdr": 8.349688042448799,
+          "ald_cirrhosis_asdr": 4.507689115699556,
+          "non_ald_cirrhosis_asdr": 3.841998926749242,
+          "liver_cancer_asdr": 4.7923927259591625,
+          "hcc_c220_asdr": 1.9159643123607397,
+          "cirrhosis_deaths": 38107.0,
+          "ald_cirrhosis_deaths": 19388.0,
+          "liver_cancer_deaths": 24698.0,
+          "hcc_c220_deaths": 9617.0
+        },
+        {
+          "year": 2015,
+          "cirrhosis_asdr": 8.694763337690619,
+          "ald_cirrhosis_asdr": 4.837494541480764,
+          "non_ald_cirrhosis_asdr": 3.857268796209854,
+          "liver_cancer_asdr": 4.8872868741428555,
+          "hcc_c220_asdr": 1.9540695698144102,
+          "cirrhosis_deaths": 40243.0,
+          "ald_cirrhosis_deaths": 21028.0,
+          "liver_cancer_deaths": 25761.0,
+          "hcc_c220_deaths": 10059.0
+        },
+        {
+          "year": 2016,
+          "cirrhosis_asdr": 8.597162033206335,
+          "ald_cirrhosis_asdr": 4.942220447265457,
+          "non_ald_cirrhosis_asdr": 3.6549415859408776,
+          "liver_cancer_asdr": 4.9123304804638215,
+          "hcc_c220_asdr": 2.0870210543053807,
+          "cirrhosis_deaths": 40491.0,
+          "ald_cirrhosis_deaths": 21815.0,
+          "liver_cancer_deaths": 26569.0,
+          "hcc_c220_deaths": 11073.0
+        },
+        {
+          "year": 2017,
+          "cirrhosis_asdr": 8.706387888828479,
+          "ald_cirrhosis_asdr": 4.977999903021517,
+          "non_ald_cirrhosis_asdr": 3.7283879858069624,
+          "liver_cancer_asdr": 4.882571860868242,
+          "hcc_c220_asdr": 2.0889546559952104,
+          "cirrhosis_deaths": 41697.0,
+          "ald_cirrhosis_deaths": 22246.0,
+          "liver_cancer_deaths": 27106.0,
+          "hcc_c220_deaths": 11389.0
+        },
+        {
+          "year": 2018,
+          "cirrhosis_asdr": 8.812293727501293,
+          "ald_cirrhosis_asdr": 5.122715147469781,
+          "non_ald_cirrhosis_asdr": 3.689578580031512,
+          "liver_cancer_asdr": 4.845367782004443,
+          "hcc_c220_asdr": 2.091142024743785,
+          "cirrhosis_deaths": 42796.0,
+          "ald_cirrhosis_deaths": 23172.0,
+          "liver_cancer_deaths": 27686.0,
+          "hcc_c220_deaths": 11769.0
+        },
+        {
+          "year": 2019,
+          "cirrhosis_asdr": 9.008897883614145,
+          "ald_cirrhosis_asdr": 5.294706982437607,
+          "non_ald_cirrhosis_asdr": 3.7141909011765364,
+          "liver_cancer_asdr": 4.745134988633685,
+          "hcc_c220_asdr": 2.0404316099334636,
+          "cirrhosis_deaths": 44294.0,
+          "ald_cirrhosis_deaths": 24110.0,
+          "liver_cancer_deaths": 27959.0,
+          "hcc_c220_deaths": 11861.0
+        },
+        {
+          "year": 2020,
+          "cirrhosis_asdr": 10.594791827314001,
+          "ald_cirrhosis_asdr": 6.542514355826443,
+          "non_ald_cirrhosis_asdr": 4.052277471487556,
+          "liver_cancer_asdr": 4.6875946303558855,
+          "hcc_c220_asdr": 2.0323520579672687,
+          "cirrhosis_deaths": 51576.0,
+          "ald_cirrhosis_deaths": 29505.0,
+          "liver_cancer_deaths": 28227.0,
+          "hcc_c220_deaths": 12112.0
+        },
+        {
+          "year": 2021,
+          "cirrhosis_asdr": 11.619538831530273,
+          "ald_cirrhosis_asdr": 7.342479749761347,
+          "non_ald_cirrhosis_asdr": 4.277059081768926,
+          "liver_cancer_asdr": 4.670183738159197,
+          "hcc_c220_asdr": 1.9846327633350902,
+          "cirrhosis_deaths": 56517.0,
+          "ald_cirrhosis_deaths": 33098.0,
+          "liver_cancer_deaths": 28719.0,
+          "hcc_c220_deaths": 12106.0
+        },
+        {
+          "year": 2022,
+          "cirrhosis_asdr": 11.0094155737155,
+          "ald_cirrhosis_asdr": 6.775597912203595,
+          "non_ald_cirrhosis_asdr": 4.233817661511907,
+          "liver_cancer_asdr": 4.590496542418908,
+          "hcc_c220_asdr": 1.9617945987741345,
+          "cirrhosis_deaths": 54745.0,
+          "ald_cirrhosis_deaths": 30910.0,
+          "liver_cancer_deaths": 28937.0,
+          "hcc_c220_deaths": 12281.0
+        },
+        {
+          "year": 2023,
+          "cirrhosis_asdr": 10.250718130191522,
+          "ald_cirrhosis_asdr": 6.18080729096108,
+          "non_ald_cirrhosis_asdr": 4.069910839230442,
+          "liver_cancer_asdr": 4.6041960465190455,
+          "hcc_c220_asdr": 1.9666203191687843,
+          "cirrhosis_deaths": 52165.0,
+          "ald_cirrhosis_deaths": 28632.0,
+          "liver_cancer_deaths": 29911.0,
+          "hcc_c220_deaths": 12757.0
+        }
+      ]
+    },
+    "paired_countries": [
+      {
+        "country": "1125",
+        "name": "Egypt",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2015-2019",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 42.31890970471913,
+        "cirrhosis_late": 41.901824670143476,
+        "cirrhosis_pct_change": -0.9855760403230465,
+        "liver_cancer_early": 8.753250850678814,
+        "liver_cancer_late": 12.156977678235172,
+        "liver_cancer_pct_change": 38.885288284550874,
+        "ald_cirrhosis_late": 0.08981808398745202
+      },
+      {
+        "country": "1310",
+        "name": "Morocco",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2015-2021",
+        "n_late_yrs": 4,
+        "cirrhosis_early": 2.4321239552696063,
+        "cirrhosis_late": 0.8184103501683085,
+        "cirrhosis_pct_change": -66.34997371761892,
+        "liver_cancer_early": 1.1056306955917328,
+        "liver_cancer_late": 0.866138714611177,
+        "liver_cancer_pct_change": -21.661119027848613,
+        "ald_cirrhosis_late": 0.01878601614910915
+      },
+      {
+        "country": "1430",
+        "name": "South Africa",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2016-2020",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 5.87606254216436,
+        "cirrhosis_late": 2.3136466024813696,
+        "cirrhosis_pct_change": -60.62590236438885,
+        "liver_cancer_early": 5.2462464851394754,
+        "liver_cancer_late": 3.8205146620679784,
+        "liver_cancer_pct_change": -27.176226414638098,
+        "ald_cirrhosis_late": 0.9273345652576209
+      },
+      {
+        "country": "2010",
+        "name": "Antigua and Barbuda",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2017-2021",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 6.8814900808664135,
+        "cirrhosis_late": 3.776795135372968,
+        "cirrhosis_pct_change": -45.116608597981866,
+        "liver_cancer_early": 4.902592009589018,
+        "liver_cancer_late": 3.3009746606232553,
+        "liver_cancer_pct_change": -32.668787160611096,
+        "ald_cirrhosis_late": 2.02895510629207
+      },
+      {
+        "country": "2020",
+        "name": "Argentina",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2019-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 5.904245350899913,
+        "cirrhosis_late": 6.494818036167771,
+        "cirrhosis_pct_change": 10.002509214456076,
+        "liver_cancer_early": 4.050592697542223,
+        "liver_cancer_late": 3.174770472934186,
+        "liver_cancer_pct_change": -21.6220758295313,
+        "ald_cirrhosis_late": 1.4276407975183723
+      },
+      {
+        "country": "2025",
+        "name": "Aruba",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2018-2022",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 6.959133829417458,
+        "cirrhosis_late": 6.182595361148839,
+        "cirrhosis_pct_change": -11.158550579758318,
+        "liver_cancer_early": 4.002765889505333,
+        "liver_cancer_late": 4.897210268586639,
+        "liver_cancer_pct_change": 22.345658071745074,
+        "ald_cirrhosis_late": 1.3520220174480042
+      },
+      {
+        "country": "2030",
+        "name": "Bahamas",
+        "early_years": "2000-2003",
+        "n_early_yrs": 4,
+        "late_years": "2015-2016",
+        "n_late_yrs": 2,
+        "cirrhosis_early": 10.340295702428538,
+        "cirrhosis_late": 2.9434012195447603,
+        "cirrhosis_pct_change": -71.5346513847426,
+        "liver_cancer_early": 3.320600036189745,
+        "liver_cancer_late": 3.8419741606783657,
+        "liver_cancer_pct_change": 15.701202156429424,
+        "ald_cirrhosis_late": 1.0489995444377258
+      },
+      {
+        "country": "2045",
+        "name": "Belize",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2018-2022",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 18.070564829441302,
+        "cirrhosis_late": 20.457005385015496,
+        "cirrhosis_pct_change": 13.206231117281442,
+        "liver_cancer_early": 9.704603889736367,
+        "liver_cancer_late": 6.546835674004802,
+        "liver_cancer_pct_change": -32.538867650963425,
+        "ald_cirrhosis_late": 7.442795518026877
+      },
+      {
+        "country": "2050",
+        "name": "Bermuda",
+        "early_years": "2000-2003",
+        "n_early_yrs": 4,
+        "late_years": "2017-2021",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 2.379656438151839,
+        "cirrhosis_late": 3.257578013031914,
+        "cirrhosis_pct_change": 36.892786740337726,
+        "liver_cancer_early": 3.9499439543178916,
+        "liver_cancer_late": 3.9640204354101862,
+        "liver_cancer_pct_change": 0.356371666410783,
+        "ald_cirrhosis_late": 1.781395980215823
+      },
+      {
+        "country": "2070",
+        "name": "Brazil",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2019-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 10.91774765421643,
+        "cirrhosis_late": 8.210698644287001,
+        "cirrhosis_pct_change": -24.794940272172052,
+        "liver_cancer_early": 4.405981199538813,
+        "liver_cancer_late": 4.307385694591434,
+        "liver_cancer_pct_change": -2.237764994496546,
+        "ald_cirrhosis_late": 4.399431802309871
+      },
+      {
+        "country": "2090",
+        "name": "Canada",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 5.3147096030381125,
+        "cirrhosis_late": 6.843708214592283,
+        "cirrhosis_pct_change": 28.76918450408147,
+        "liver_cancer_early": 3.0927430433389906,
+        "liver_cancer_late": 4.335365378894492,
+        "liver_cancer_pct_change": 40.17864782629792,
+        "ald_cirrhosis_late": 3.9123214710852166
+      },
+      {
+        "country": "2110",
+        "name": "Cayman Islands",
+        "early_years": "2003-2004",
+        "n_early_yrs": 2,
+        "late_years": "2017-2018",
+        "n_late_yrs": 2,
+        "cirrhosis_early": 2.5816986886155346,
+        "cirrhosis_late": 3.402302229218283,
+        "cirrhosis_pct_change": 31.785411063705755,
+        "liver_cancer_early": 6.040915679137607,
+        "liver_cancer_late": 3.772747380743821,
+        "liver_cancer_pct_change": -37.546763088035455,
+        "ald_cirrhosis_late": 3.1954957701493125
+      },
+      {
+        "country": "2120",
+        "name": "Chile",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2019-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 20.246789321907396,
+        "cirrhosis_late": 9.756971414991353,
+        "cirrhosis_pct_change": -51.809784455878486,
+        "liver_cancer_early": 4.421778577316401,
+        "liver_cancer_late": 4.983012089238185,
+        "liver_cancer_pct_change": 12.692483400252033,
+        "ald_cirrhosis_late": 5.95869231272164
+      },
+      {
+        "country": "2130",
+        "name": "Colombia",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2019-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 6.821334635749539,
+        "cirrhosis_late": 5.113137900892511,
+        "cirrhosis_pct_change": -25.0419723715743,
+        "liver_cancer_early": 6.040928476802768,
+        "liver_cancer_late": 3.8684246647778955,
+        "liver_cancer_pct_change": -35.963077867372725,
+        "ald_cirrhosis_late": 1.3579246448461124
+      },
+      {
+        "country": "2140",
+        "name": "Costa Rica",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2019-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 8.045003806176435,
+        "cirrhosis_late": 6.166393676375778,
+        "cirrhosis_pct_change": -23.35126464897856,
+        "liver_cancer_early": 5.971097485544316,
+        "liver_cancer_late": 5.934308128174836,
+        "liver_cancer_pct_change": -0.6161238777049837,
+        "ald_cirrhosis_late": 3.8614661761524394
+      },
+      {
+        "country": "2150",
+        "name": "Cuba",
+        "early_years": "2001-2004",
+        "n_early_yrs": 4,
+        "late_years": "2019-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 7.568535661252002,
+        "cirrhosis_late": 10.222117119729187,
+        "cirrhosis_pct_change": 35.060698360219185,
+        "liver_cancer_early": 4.499851722630136,
+        "liver_cancer_late": 4.036381155430789,
+        "liver_cancer_pct_change": -10.299685317818682,
+        "ald_cirrhosis_late": 5.50157775164796
+      },
+      {
+        "country": "2160",
+        "name": "Dominica",
+        "early_years": "2001-2004",
+        "n_early_yrs": 4,
+        "late_years": "2016-2022",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 8.441909371870235,
+        "cirrhosis_late": 7.1795504245860355,
+        "cirrhosis_pct_change": -14.953476656484577,
+        "liver_cancer_early": 5.344394243496545,
+        "liver_cancer_late": 3.38887346580781,
+        "liver_cancer_pct_change": -36.59012955618605,
+        "ald_cirrhosis_late": 3.29162991859155
+      },
+      {
+        "country": "2170",
+        "name": "Dominican Republic",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2018-2022",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 12.709463771201182,
+        "cirrhosis_late": 2.0994019424187966,
+        "cirrhosis_pct_change": -83.4815852170262,
+        "liver_cancer_early": 5.275779300893731,
+        "liver_cancer_late": 3.135716900857374,
+        "liver_cancer_pct_change": -40.56391061835784,
+        "ald_cirrhosis_late": 0.48453855403276946
+      },
+      {
+        "country": "2180",
+        "name": "Ecuador",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 14.319413898181136,
+        "cirrhosis_late": 12.8906361898424,
+        "cirrhosis_pct_change": -9.97790634797015,
+        "liver_cancer_early": 6.417715550850632,
+        "liver_cancer_late": 4.7968306234299645,
+        "liver_cancer_pct_change": -25.25641584731546,
+        "ald_cirrhosis_late": 2.2351645981940083
+      },
+      {
+        "country": "2190",
+        "name": "El Salvador",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2015-2018",
+        "n_late_yrs": 4,
+        "cirrhosis_early": 10.220505803419654,
+        "cirrhosis_late": 15.183543673352487,
+        "cirrhosis_pct_change": 48.55961109353573,
+        "liver_cancer_early": 5.063228161749121,
+        "liver_cancer_late": 4.66798425048877,
+        "liver_cancer_pct_change": -7.806164340889827,
+        "ald_cirrhosis_late": 4.439122696397148
+      },
+      {
+        "country": "2230",
+        "name": "Grenada",
+        "early_years": "2001-2004",
+        "n_early_yrs": 4,
+        "late_years": "2019-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 11.131718894934377,
+        "cirrhosis_late": 4.574718452052991,
+        "cirrhosis_pct_change": -58.903755159189544,
+        "liver_cancer_early": 3.576830878379095,
+        "liver_cancer_late": 3.5171524124759808,
+        "liver_cancer_pct_change": -1.6684732360104926,
+        "ald_cirrhosis_late": 2.755758273857385
+      },
+      {
+        "country": "2260",
+        "name": "Guyana",
+        "early_years": "2001-2004",
+        "n_early_yrs": 4,
+        "late_years": "2016-2020",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 23.989800217251542,
+        "cirrhosis_late": 18.21707859614379,
+        "cirrhosis_pct_change": -24.063233410991366,
+        "liver_cancer_early": 4.5482579190408785,
+        "liver_cancer_late": 5.680831426246351,
+        "liver_cancer_pct_change": 24.90125950122691,
+        "ald_cirrhosis_late": 6.74753795660196
+      },
+      {
+        "country": "2290",
+        "name": "Jamaica",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2017-2021",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 3.5930950398188153,
+        "cirrhosis_late": 1.6699846512319105,
+        "cirrhosis_pct_change": -53.52239134436809,
+        "liver_cancer_early": 4.603608850614332,
+        "liver_cancer_late": 3.651871920990872,
+        "liver_cancer_pct_change": -20.673714047110128,
+        "ald_cirrhosis_late": 0.5884889990497664
+      },
+      {
+        "country": "2310",
+        "name": "Mexico",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2019-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 34.571274239845344,
+        "cirrhosis_late": 24.57449098885186,
+        "cirrhosis_pct_change": -28.916444275784396,
+        "liver_cancer_early": 6.599654145698432,
+        "liver_cancer_late": 5.517878366984794,
+        "liver_cancer_pct_change": -16.391401046655226,
+        "ald_cirrhosis_late": 11.329975172496992
+      },
+      {
+        "country": "2340",
+        "name": "Nicaragua",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2018-2022",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 17.12023429361406,
+        "cirrhosis_late": 17.33688235733648,
+        "cirrhosis_pct_change": 1.2654503437679665,
+        "liver_cancer_early": 6.947682641785933,
+        "liver_cancer_late": 8.154956609058383,
+        "liver_cancer_pct_change": 17.376642393126268,
+        "ald_cirrhosis_late": 8.97178695803812
+      },
+      {
+        "country": "2350",
+        "name": "Panama",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2018-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 8.68448539811902,
+        "cirrhosis_late": 7.551592611841707,
+        "cirrhosis_pct_change": -13.0450191847025,
+        "liver_cancer_early": 3.784725450491119,
+        "liver_cancer_late": 4.0397161827134065,
+        "liver_cancer_pct_change": 6.737364058711287,
+        "ald_cirrhosis_late": 0.6850531425624418
+      },
+      {
+        "country": "2360",
+        "name": "Paraguay",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2018-2022",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 5.390731528079571,
+        "cirrhosis_late": 7.930349454360735,
+        "cirrhosis_pct_change": 47.11082184398626,
+        "liver_cancer_early": 2.9200303326109016,
+        "liver_cancer_late": 2.763132120377091,
+        "liver_cancer_pct_change": -5.373170630509249,
+        "ald_cirrhosis_late": 4.50888273296502
+      },
+      {
+        "country": "2370",
+        "name": "Peru",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2018-2022",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 14.73059810183106,
+        "cirrhosis_late": 14.027675036999359,
+        "cirrhosis_pct_change": -4.771856919674739,
+        "liver_cancer_early": 5.765475335209927,
+        "liver_cancer_late": 4.942364335948237,
+        "liver_cancer_pct_change": -14.276550525416823,
+        "ald_cirrhosis_late": 2.326335494550464
+      },
+      {
+        "country": "2380",
+        "name": "Puerto Rico",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2016-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 5.891028376713696,
+        "cirrhosis_late": 5.069735786355282,
+        "cirrhosis_pct_change": -13.941412905170411,
+        "liver_cancer_early": 5.0664830740408195,
+        "liver_cancer_late": 4.450636728265318,
+        "liver_cancer_pct_change": -12.155302539762125,
+        "ald_cirrhosis_late": 2.2206626159096188
+      },
+      {
+        "country": "2385",
+        "name": "Saint Kitts and Nevis",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2018-2022",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 4.4613397028031985,
+        "cirrhosis_late": 6.14526589614511,
+        "cirrhosis_pct_change": 37.74485480860937,
+        "liver_cancer_early": 5.40044152578973,
+        "liver_cancer_late": 8.94027716012574,
+        "liver_cancer_pct_change": 65.54715234729562,
+        "ald_cirrhosis_late": 4.29089257571929
+      },
+      {
+        "country": "2400",
+        "name": "Saint Lucia",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2016-2020",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 9.04045017376147,
+        "cirrhosis_late": 5.09170197808695,
+        "cirrhosis_pct_change": -43.67866776297447,
+        "liver_cancer_early": 5.21897134966236,
+        "liver_cancer_late": 2.1266197593085616,
+        "liver_cancer_pct_change": -59.25212811436218,
+        "ald_cirrhosis_late": 3.1548750618584736
+      },
+      {
+        "country": "2420",
+        "name": "Saint Vincent and Grenadines",
+        "early_years": "2000-2003",
+        "n_early_yrs": 4,
+        "late_years": "2018-2022",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 7.062229437182234,
+        "cirrhosis_late": 4.891358513077311,
+        "cirrhosis_pct_change": -30.73917299649615,
+        "liver_cancer_early": 2.530430461716736,
+        "liver_cancer_late": 3.948574229648332,
+        "liver_cancer_pct_change": 56.043577936122226,
+        "ald_cirrhosis_late": 2.8927744779781066
+      },
+      {
+        "country": "2440",
+        "name": "Trinidad and Tobago",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2016-2020",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 8.714755277325738,
+        "cirrhosis_late": 5.385950877456288,
+        "cirrhosis_pct_change": -38.197336516498794,
+        "liver_cancer_early": 3.4691320400893013,
+        "liver_cancer_late": 2.5448152992110566,
+        "liver_cancer_pct_change": -26.64403459415316,
+        "ald_cirrhosis_late": 3.7557617770183156
+      },
+      {
+        "country": "2445",
+        "name": "Turks and Caicos Islands",
+        "early_years": "2000-2000",
+        "n_early_yrs": 1,
+        "late_years": "2020-2020",
+        "n_late_yrs": 1,
+        "cirrhosis_early": 9.596277234972966,
+        "cirrhosis_late": 3.252297131489618,
+        "cirrhosis_pct_change": -66.1087622642159,
+        "liver_cancer_early": 9.596277234972966,
+        "liver_cancer_late": 1.204227641841291,
+        "liver_cancer_pct_change": -87.4510957493749,
+        "ald_cirrhosis_late": null
+      },
+      {
+        "country": "2450",
+        "name": "United States of America",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2019-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 7.3532167502006045,
+        "cirrhosis_late": 10.496672449273088,
+        "cirrhosis_pct_change": 42.749395344380765,
+        "liver_cancer_early": 3.492371878707144,
+        "liver_cancer_late": 4.659521189217345,
+        "liver_cancer_pct_change": 33.419960732883716,
+        "ald_cirrhosis_late": 6.4272212582380135
+      },
+      {
+        "country": "2455",
+        "name": "Virgin Islands (USA)",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2016-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 8.70890846596661,
+        "cirrhosis_late": 4.594269272707611,
+        "cirrhosis_pct_change": -47.24632494805205,
+        "liver_cancer_early": 2.1429743287370466,
+        "liver_cancer_late": 2.223833931688771,
+        "liver_cancer_pct_change": 3.7732417914394065,
+        "ald_cirrhosis_late": 2.2608309187447317
+      },
+      {
+        "country": "2460",
+        "name": "Uruguay",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2019-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 5.056448023782066,
+        "cirrhosis_late": 3.461707461403359,
+        "cirrhosis_pct_change": -31.538751211881145,
+        "liver_cancer_early": 1.7374894369164786,
+        "liver_cancer_late": 2.7717340121033573,
+        "liver_cancer_pct_change": 59.52522951865261,
+        "ald_cirrhosis_late": 2.0355091908379266
+      },
+      {
+        "country": "2470",
+        "name": "Venezuela",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2015-2016",
+        "n_late_yrs": 2,
+        "cirrhosis_early": 10.854035710251539,
+        "cirrhosis_late": 9.343753802980688,
+        "cirrhosis_pct_change": -13.91447335892219,
+        "liver_cancer_early": 4.35115395743153,
+        "liver_cancer_late": 3.8945389927339993,
+        "liver_cancer_pct_change": -10.494111887667348,
+        "ald_cirrhosis_late": 3.5213168451528194
+      },
+      {
+        "country": "3080",
+        "name": "Cyprus",
+        "early_years": "2004-2004",
+        "n_early_yrs": 1,
+        "late_years": "2019-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 4.491651312910867,
+        "cirrhosis_late": 3.9367347746314394,
+        "cirrhosis_pct_change": -12.35439929819057,
+        "liver_cancer_early": 2.5513084762591838,
+        "liver_cancer_late": 3.8657030074586887,
+        "liver_cancer_pct_change": 51.518448021099964,
+        "ald_cirrhosis_late": 1.3064923942759692
+      },
+      {
+        "country": "3090",
+        "name": "Hong Kong SAR",
+        "early_years": "2001-2004",
+        "n_early_yrs": 4,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 3.9793847763279935,
+        "cirrhosis_late": 1.956928230915872,
+        "cirrhosis_pct_change": -50.82334730340799,
+        "liver_cancer_early": 16.12095704278248,
+        "liver_cancer_late": 8.355657340799263,
+        "liver_cancer_pct_change": -48.16897459236033,
+        "ald_cirrhosis_late": 0.5428898251464658
+      },
+      {
+        "country": "3150",
+        "name": "Israel",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2019-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 3.3206649895391607,
+        "cirrhosis_late": 2.201809922356044,
+        "cirrhosis_pct_change": -33.69370504726496,
+        "liver_cancer_early": 3.289271105180235,
+        "liver_cancer_late": 2.593879974910957,
+        "liver_cancer_pct_change": -21.141192319906814,
+        "ald_cirrhosis_late": 0.3703631631002284
+      },
+      {
+        "country": "3160",
+        "name": "Japan",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2019-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 5.824195239841992,
+        "cirrhosis_late": 4.991917450786522,
+        "cirrhosis_pct_change": -14.290004966901652,
+        "liver_cancer_early": 13.347793468018367,
+        "liver_cancer_late": 5.254421567862272,
+        "liver_cancer_pct_change": -60.63453049036164,
+        "ald_cirrhosis_late": 2.686409839841434
+      },
+      {
+        "country": "3190",
+        "name": "Kuwait",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2018-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 4.270928026557566,
+        "cirrhosis_late": 1.8988651358619208,
+        "cirrhosis_pct_change": -55.53975332634123,
+        "liver_cancer_early": 7.025101912818322,
+        "liver_cancer_late": 3.435720486624848,
+        "liver_cancer_pct_change": -51.093656301898264,
+        "ald_cirrhosis_late": 0.02269586721879269
+      },
+      {
+        "country": "3236",
+        "name": "Malaysia",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2016-2020",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 1.743514601484362,
+        "cirrhosis_late": 1.8834665082166786,
+        "cirrhosis_pct_change": 8.026999407585505,
+        "liver_cancer_early": 3.701548709584255,
+        "liver_cancer_late": 4.741264645421104,
+        "liver_cancer_pct_change": 28.088673617741648,
+        "ald_cirrhosis_late": 0.19170000781156266
+      },
+      {
+        "country": "3255",
+        "name": "Maldives",
+        "early_years": "2004-2004",
+        "n_early_yrs": 1,
+        "late_years": "2016-2020",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 0.5175987871821067,
+        "cirrhosis_late": 0.9236556494806181,
+        "cirrhosis_pct_change": 78.45011857719992,
+        "liver_cancer_early": 2.571884430294502,
+        "liver_cancer_late": 5.43189637142486,
+        "liver_cancer_pct_change": 111.2029727091144,
+        "ald_cirrhosis_late": 0.2305074198806881
+      },
+      {
+        "country": "3300",
+        "name": "Philippines",
+        "early_years": "2000-2003",
+        "n_early_yrs": 4,
+        "late_years": "2016-2019",
+        "n_late_yrs": 4,
+        "cirrhosis_early": 12.573699684556555,
+        "cirrhosis_late": 9.282825044372593,
+        "cirrhosis_pct_change": -26.172683639215,
+        "liver_cancer_early": 12.579942303059921,
+        "liver_cancer_late": 8.514324408932602,
+        "liver_cancer_pct_change": -32.31825549103199,
+        "ald_cirrhosis_late": 2.3405791749973055
+      },
+      {
+        "country": "3320",
+        "name": "Qatar",
+        "early_years": "2001-2004",
+        "n_early_yrs": 2,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 4.2704347322331575,
+        "cirrhosis_late": 2.0759006084761946,
+        "cirrhosis_pct_change": -51.38900981655714,
+        "liver_cancer_early": 4.362205749363553,
+        "liver_cancer_late": 4.186198069731445,
+        "liver_cancer_pct_change": -4.034832141005448,
+        "ald_cirrhosis_late": 0.3171672821865231
+      },
+      {
+        "country": "3325",
+        "name": "Republic of Korea",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2019-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 18.585170066180673,
+        "cirrhosis_late": 6.925521803417126,
+        "cirrhosis_pct_change": -62.736301154330256,
+        "liver_cancer_early": 22.312235997336778,
+        "liver_cancer_late": 10.289021693437824,
+        "liver_cancer_pct_change": -53.88619188742025,
+        "ald_cirrhosis_late": 4.455319485519808
+      },
+      {
+        "country": "3365",
+        "name": "Sri Lanka",
+        "early_years": "2004-2004",
+        "n_early_yrs": 1,
+        "late_years": "2015-2019",
+        "n_late_yrs": 2,
+        "cirrhosis_early": 16.17111629168445,
+        "cirrhosis_late": 4.853676549726952,
+        "cirrhosis_pct_change": -69.98551947695275,
+        "liver_cancer_early": 1.8369027442746315,
+        "liver_cancer_late": 3.980473896413151,
+        "liver_cancer_pct_change": 116.69486361320602,
+        "ald_cirrhosis_late": 1.060011382468335
+      },
+      {
+        "country": "3380",
+        "name": "Thailand",
+        "early_years": "2000-2004",
+        "n_early_yrs": 4,
+        "late_years": "2018-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 7.08793267108335,
+        "cirrhosis_late": 9.944213460238487,
+        "cirrhosis_pct_change": 40.297797985693485,
+        "liver_cancer_early": 19.245519505660297,
+        "liver_cancer_late": 15.600597534912609,
+        "liver_cancer_pct_change": -18.93906771223131,
+        "ald_cirrhosis_late": 2.553123959054514
+      },
+      {
+        "country": "4010",
+        "name": "Austria",
+        "early_years": "2002-2004",
+        "n_early_yrs": 3,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 13.907765994642679,
+        "cirrhosis_late": 8.447376331443785,
+        "cirrhosis_pct_change": -39.26144332096367,
+        "liver_cancer_early": 5.232524718195528,
+        "liver_cancer_late": 4.108325267864361,
+        "liver_cancer_pct_change": -21.484837834055277,
+        "ald_cirrhosis_late": 4.584811464480529
+      },
+      {
+        "country": "4020",
+        "name": "Belgium",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2018-2022",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 7.798997329821509,
+        "cirrhosis_late": 6.648183361349171,
+        "cirrhosis_pct_change": -14.755922073109303,
+        "liver_cancer_early": 3.372229415809458,
+        "liver_cancer_late": 3.9656851024591235,
+        "liver_cancer_pct_change": 17.598318900471803,
+        "ald_cirrhosis_late": 3.7835844366687894
+      },
+      {
+        "country": "4038",
+        "name": "Croatia",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2018-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 20.279319265587134,
+        "cirrhosis_late": 12.91830897364699,
+        "cirrhosis_pct_change": -36.29811334166115,
+        "liver_cancer_early": 5.604623799894414,
+        "liver_cancer_late": 5.384727295707178,
+        "liver_cancer_pct_change": -3.9234837526718374,
+        "ald_cirrhosis_late": 10.10207178444882
+      },
+      {
+        "country": "4045",
+        "name": "Czech Republic",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 12.498646272243732,
+        "cirrhosis_late": 13.039509028825316,
+        "cirrhosis_pct_change": 4.327370699198843,
+        "liver_cancer_early": 5.947088295928132,
+        "liver_cancer_late": 3.676776735133855,
+        "liver_cancer_pct_change": -38.17517830277919,
+        "ald_cirrhosis_late": 10.348941802009424
+      },
+      {
+        "country": "4050",
+        "name": "Denmark",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2018-2022",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 10.757951139739598,
+        "cirrhosis_late": 6.73450358983559,
+        "cirrhosis_pct_change": -37.399756678959946,
+        "liver_cancer_early": 2.770130863744132,
+        "liver_cancer_late": 3.863618116929735,
+        "liver_cancer_pct_change": 39.47420923312035,
+        "ald_cirrhosis_late": 6.284905826961239
+      },
+      {
+        "country": "4055",
+        "name": "Estonia",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 16.18792774513288,
+        "cirrhosis_late": 22.626174105308383,
+        "cirrhosis_pct_change": 39.77189953860062,
+        "liver_cancer_early": 3.7592047555407015,
+        "liver_cancer_late": 4.494612331942219,
+        "liver_cancer_pct_change": 19.56284970425189,
+        "ald_cirrhosis_late": 19.551607982865526
+      },
+      {
+        "country": "4070",
+        "name": "Finland",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 10.324748385553116,
+        "cirrhosis_late": 12.516623957008738,
+        "cirrhosis_pct_change": 21.229336440998402,
+        "liver_cancer_early": 3.872322414469773,
+        "liver_cancer_late": 4.290150844833399,
+        "liver_cancer_pct_change": 10.790125037169414,
+        "ald_cirrhosis_late": 11.205117438653737
+      },
+      {
+        "country": "4080",
+        "name": "France",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2019-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 9.963156844399508,
+        "cirrhosis_late": 5.705897783396518,
+        "cirrhosis_pct_change": -42.730021493098164,
+        "liver_cancer_early": 6.692457015784802,
+        "liver_cancer_late": 5.693530237209501,
+        "liver_cancer_pct_change": -14.926159050692988,
+        "ald_cirrhosis_late": 3.352420638491016
+      },
+      {
+        "country": "4084",
+        "name": "Georgia",
+        "early_years": "2000-2004",
+        "n_early_yrs": 3,
+        "late_years": "2019-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 19.477324540953997,
+        "cirrhosis_late": 6.478011852835863,
+        "cirrhosis_pct_change": -66.74075107587353,
+        "liver_cancer_early": 4.8844321635626295,
+        "liver_cancer_late": 6.365318117730622,
+        "liver_cancer_pct_change": 30.31848748387278,
+        "ald_cirrhosis_late": 1.5607334619389628
+      },
+      {
+        "country": "4085",
+        "name": "Germany",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2016-2020",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 13.185647731111867,
+        "cirrhosis_late": 9.032636416944367,
+        "cirrhosis_pct_change": -31.496452801240594,
+        "liver_cancer_early": 3.6687774829400452,
+        "liver_cancer_late": 4.002442531358895,
+        "liver_cancer_pct_change": 9.09472024319831,
+        "ald_cirrhosis_late": 5.5990219123426685
+      },
+      {
+        "country": "4150",
+        "name": "Hungary",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 43.92335436478012,
+        "cirrhosis_late": 18.421635350211215,
+        "cirrhosis_pct_change": -58.05958898944527,
+        "liver_cancer_early": 5.68084622190274,
+        "liver_cancer_late": 3.9340828101680705,
+        "liver_cancer_pct_change": -30.74829600209824,
+        "ald_cirrhosis_late": 16.359154753155792
+      },
+      {
+        "country": "4160",
+        "name": "Iceland",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 1.0319843554543575,
+        "cirrhosis_late": 2.5890092628807158,
+        "cirrhosis_pct_change": 150.8767937417848,
+        "liver_cancer_early": 1.413421247009199,
+        "liver_cancer_late": 3.6681350355155287,
+        "liver_cancer_pct_change": 159.52171323852014,
+        "ald_cirrhosis_late": 1.6430105025361268
+      },
+      {
+        "country": "4180",
+        "name": "Italy",
+        "early_years": "2003-2004",
+        "n_early_yrs": 2,
+        "late_years": "2019-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 8.220300782449801,
+        "cirrhosis_late": 3.5306407146719927,
+        "cirrhosis_pct_change": -57.04973810435442,
+        "liver_cancer_early": 7.9371588309852505,
+        "liver_cancer_late": 5.054380396504248,
+        "liver_cancer_pct_change": -36.320029570621045,
+        "ald_cirrhosis_late": 0.8884511816374377
+      },
+      {
+        "country": "4184",
+        "name": "Kyrgyzstan",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2019-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 43.11039486884114,
+        "cirrhosis_late": 25.033276227816252,
+        "cirrhosis_pct_change": -41.93215742055397,
+        "liver_cancer_early": 6.403419287500654,
+        "liver_cancer_late": 6.694960057400644,
+        "liver_cancer_pct_change": 4.552892084843984,
+        "ald_cirrhosis_late": 0.9522666880899069
+      },
+      {
+        "country": "4186",
+        "name": "Latvia",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 11.304549493809692,
+        "cirrhosis_late": 16.426807609389954,
+        "cirrhosis_pct_change": 45.3114749808047,
+        "liver_cancer_early": 3.5181093534313312,
+        "liver_cancer_late": 4.670652601729545,
+        "liver_cancer_pct_change": 32.76030198362365,
+        "ald_cirrhosis_late": 8.0820911856149
+      },
+      {
+        "country": "4188",
+        "name": "Lithuania",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 15.438373591752754,
+        "cirrhosis_late": 19.36847821343789,
+        "cirrhosis_pct_change": 25.456727020679264,
+        "liver_cancer_early": 2.573824791760545,
+        "liver_cancer_late": 4.132476039471173,
+        "liver_cancer_pct_change": 60.55778360284116,
+        "ald_cirrhosis_late": 8.363157212626245
+      },
+      {
+        "country": "4190",
+        "name": "Luxembourg",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 11.369791265741423,
+        "cirrhosis_late": 7.092093833376978,
+        "cirrhosis_pct_change": -37.623359412530924,
+        "liver_cancer_early": 4.1194306884834155,
+        "liver_cancer_late": 4.14763199313374,
+        "liver_cancer_pct_change": 0.6845922842971073,
+        "ald_cirrhosis_late": 4.287794622147577
+      },
+      {
+        "country": "4200",
+        "name": "Malta",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2018-2022",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 3.7897567589829313,
+        "cirrhosis_late": 3.295872570970952,
+        "cirrhosis_pct_change": -13.032081461199757,
+        "liver_cancer_early": 2.075762792911335,
+        "liver_cancer_late": 3.8013287788302605,
+        "liver_cancer_pct_change": 83.12924732111394,
+        "ald_cirrhosis_late": 2.4836490357023955
+      },
+      {
+        "country": "4207",
+        "name": "Montenegro",
+        "early_years": "2000-2002",
+        "n_early_yrs": 2,
+        "late_years": "2017-2019",
+        "n_late_yrs": 2,
+        "cirrhosis_early": 0.3542550224268771,
+        "cirrhosis_late": 4.381582968224726,
+        "cirrhosis_pct_change": 1136.84427625275,
+        "liver_cancer_early": 5.190291206503774,
+        "liver_cancer_late": 4.531272259718834,
+        "liver_cancer_pct_change": -12.697147820128976,
+        "ald_cirrhosis_late": 1.7307859730131705
+      },
+      {
+        "country": "4210",
+        "name": "Netherlands",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 3.524160941032887,
+        "cirrhosis_late": 2.9342196958864677,
+        "cirrhosis_pct_change": -16.739906463338617,
+        "liver_cancer_early": 2.0772846413176955,
+        "liver_cancer_late": 3.2178534566832675,
+        "liver_cancer_pct_change": 54.90671777374085,
+        "ald_cirrhosis_late": 1.5178756112124714
+      },
+      {
+        "country": "4220",
+        "name": "Norway",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2015-2016",
+        "n_late_yrs": 2,
+        "cirrhosis_early": 3.617625945689644,
+        "cirrhosis_late": 2.4078376719623664,
+        "cirrhosis_pct_change": -33.441497045008894,
+        "liver_cancer_early": 1.3312427251058312,
+        "liver_cancer_late": 2.9165014181942723,
+        "liver_cancer_pct_change": 119.08111595219543,
+        "ald_cirrhosis_late": 1.7769059379010854
+      },
+      {
+        "country": "4230",
+        "name": "Poland",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 10.81276608064398,
+        "cirrhosis_late": 14.756508381768208,
+        "cirrhosis_pct_change": 36.47301968535094,
+        "liver_cancer_early": 3.8142174521106447,
+        "liver_cancer_late": 2.8639499224851845,
+        "liver_cancer_pct_change": -24.913826795575535,
+        "ald_cirrhosis_late": 11.574926459824189
+      },
+      {
+        "country": "4240",
+        "name": "Portugal",
+        "early_years": "2002-2003",
+        "n_early_yrs": 2,
+        "late_years": "2016-2022",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 10.966880203820601,
+        "cirrhosis_late": 5.864086601358446,
+        "cirrhosis_pct_change": -46.5291268585615,
+        "liver_cancer_early": 3.8044117421579378,
+        "liver_cancer_late": 5.3077433165396,
+        "liver_cancer_pct_change": 39.51548034937309,
+        "ald_cirrhosis_late": 3.689067417408316
+      },
+      {
+        "country": "4260",
+        "name": "Republic of Moldova",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2019-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 78.53981587274957,
+        "cirrhosis_late": 54.43919346057369,
+        "cirrhosis_pct_change": -30.68586569037006,
+        "liver_cancer_early": 6.873838638376495,
+        "liver_cancer_late": 9.399730903727127,
+        "liver_cancer_pct_change": 36.746458539899805,
+        "ald_cirrhosis_late": 3.187250616435571
+      },
+      {
+        "country": "4270",
+        "name": "Romania",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2019-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 35.37068863699418,
+        "cirrhosis_late": 26.01239211999304,
+        "cirrhosis_pct_change": -26.457773025129356,
+        "liver_cancer_early": 6.782907236439018,
+        "liver_cancer_late": 6.825896313779066,
+        "liver_cancer_pct_change": 0.6337854232931633,
+        "ald_cirrhosis_late": 3.6105624629597863
+      },
+      {
+        "country": "4273",
+        "name": "Serbia",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 7.820588776478944,
+        "cirrhosis_late": 6.000036367653303,
+        "cirrhosis_pct_change": -23.27896864109644,
+        "liver_cancer_early": 5.8637222476987345,
+        "liver_cancer_late": 4.406491312911725,
+        "liver_cancer_pct_change": -24.85163643893453,
+        "ald_cirrhosis_late": 4.357252341958256
+      },
+      {
+        "country": "4274",
+        "name": "Slovakia",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 19.50571177295486,
+        "cirrhosis_late": 20.091123209316656,
+        "cirrhosis_pct_change": 3.001230835234028,
+        "liver_cancer_early": 5.091100594732248,
+        "liver_cancer_late": 4.016506041057601,
+        "liver_cancer_pct_change": -21.107313314267028,
+        "ald_cirrhosis_late": 16.182911487489925
+      },
+      {
+        "country": "4276",
+        "name": "Slovenia",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 24.05850759143812,
+        "cirrhosis_late": 8.177356493525199,
+        "cirrhosis_pct_change": -66.0105413336805,
+        "liver_cancer_early": 4.536550027482972,
+        "liver_cancer_late": 5.5492641126241775,
+        "liver_cancer_pct_change": 22.323441359757084,
+        "ald_cirrhosis_late": 7.98663410909074
+      },
+      {
+        "country": "4280",
+        "name": "Spain",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 7.935176899181251,
+        "cirrhosis_late": 4.195161983404119,
+        "cirrhosis_pct_change": -47.13209249516574,
+        "liver_cancer_early": 5.7598394347988195,
+        "liver_cancer_late": 4.647192519642541,
+        "liver_cancer_pct_change": -19.317325209346592,
+        "ald_cirrhosis_late": 1.5323209443086807
+      },
+      {
+        "country": "4290",
+        "name": "Sweden",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 4.04716785174864,
+        "cirrhosis_late": 3.75729276204794,
+        "cirrhosis_pct_change": -7.162418271716968,
+        "liver_cancer_early": 3.3169508676989756,
+        "liver_cancer_late": 3.3197857845218217,
+        "liver_cancer_pct_change": 0.08546755547249692,
+        "ald_cirrhosis_late": 2.345730039807158
+      },
+      {
+        "country": "4300",
+        "name": "Switzerland",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2019-2023",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 5.981277738632243,
+        "cirrhosis_late": 3.5227514529048207,
+        "cirrhosis_pct_change": -41.10369712224099,
+        "liver_cancer_early": 4.154124975725628,
+        "liver_cancer_late": 3.7075162810158453,
+        "liver_cancer_pct_change": -10.75096915281829,
+        "ald_cirrhosis_late": 2.812505862948818
+      },
+      {
+        "country": "4308",
+        "name": "United Kingdom",
+        "early_years": "2001-2004",
+        "n_early_yrs": 4,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 8.550540538266839,
+        "cirrhosis_late": 9.687159292737698,
+        "cirrhosis_pct_change": 13.292946210640944,
+        "liver_cancer_early": 2.422820758159542,
+        "liver_cancer_late": 4.313674953987446,
+        "liver_cancer_pct_change": 78.04350319601282,
+        "ald_cirrhosis_late": 7.9551876121068075
+      },
+      {
+        "country": "4335",
+        "name": "Uzbekistan",
+        "early_years": "2004-2004",
+        "n_early_yrs": 1,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 33.13278570131482,
+        "cirrhosis_late": 16.572100269353143,
+        "cirrhosis_pct_change": -49.98277410554252,
+        "liver_cancer_early": 4.505537957218497,
+        "liver_cancer_late": 3.9784141937295265,
+        "liver_cancer_pct_change": -11.699463382490096,
+        "ald_cirrhosis_late": 0.543066061463761
+      },
+      {
+        "country": "5020",
+        "name": "Australia",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2020-2024",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 3.9183929451331947,
+        "cirrhosis_late": 4.779074691687339,
+        "cirrhosis_pct_change": 21.965171911182274,
+        "liver_cancer_early": 2.9278308769105528,
+        "liver_cancer_late": 4.712104873334918,
+        "liver_cancer_pct_change": 60.94183958832799,
+        "ald_cirrhosis_late": 2.9936644017477247
+      },
+      {
+        "country": "5070",
+        "name": "Fiji",
+        "early_years": "2001-2004",
+        "n_early_yrs": 4,
+        "late_years": "2019-2019",
+        "n_late_yrs": 1,
+        "cirrhosis_early": 0.9843458730919066,
+        "cirrhosis_late": 1.2727202529546693,
+        "cirrhosis_pct_change": 29.29604194478476,
+        "liver_cancer_early": 6.462369178807583,
+        "liver_cancer_late": 7.7209373075792564,
+        "liver_cancer_pct_change": 19.475336272941014,
+        "ald_cirrhosis_late": 0.5961313083319583
+      },
+      {
+        "country": "5150",
+        "name": "New Zealand",
+        "early_years": "2000-2004",
+        "n_early_yrs": 5,
+        "late_years": "2016-2020",
+        "n_late_yrs": 5,
+        "cirrhosis_early": 2.2769992489478,
+        "cirrhosis_late": 2.235512361055764,
+        "cirrhosis_pct_change": -1.821998312525018,
+        "liver_cancer_early": 2.8072799425736443,
+        "liver_cancer_late": 3.5350872269890785,
+        "liver_cancer_pct_change": 25.925710983714673,
+        "ald_cirrhosis_late": 1.778469091376099
+      }
+    ],
+    "all_late_countries": [
+      {
+        "country": "1030",
+        "name": "Botswana",
+        "late_years": "2021-2021",
+        "cirrhosis_late": 2.21893853083853,
+        "liver_cancer_late": 5.10781324290052
+      },
+      {
+        "country": "1125",
+        "name": "Egypt",
+        "late_years": "2015-2019",
+        "cirrhosis_late": 41.901824670143476,
+        "liver_cancer_late": 12.156977678235172
+      },
+      {
+        "country": "1250",
+        "name": "Libyan Arab Jamahiriya",
+        "late_years": "2016-2017",
+        "cirrhosis_late": 2.813655743505851,
+        "liver_cancer_late": 1.3314701238672983
+      },
+      {
+        "country": "1300",
+        "name": "Mauritius",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 11.334095283034051,
+        "liver_cancer_late": 3.0919019955146467
+      },
+      {
+        "country": "1310",
+        "name": "Morocco",
+        "late_years": "2015-2021",
+        "cirrhosis_late": 0.8184103501683085,
+        "liver_cancer_late": 0.866138714611177
+      },
+      {
+        "country": "1365",
+        "name": "Rodrigues",
+        "late_years": "2016-2016",
+        "cirrhosis_late": 7.383960965019715,
+        "liver_cancer_late": 7.396945404977567
+      },
+      {
+        "country": "1430",
+        "name": "South Africa",
+        "late_years": "2016-2020",
+        "cirrhosis_late": 2.3136466024813696,
+        "liver_cancer_late": 3.8205146620679784
+      },
+      {
+        "country": "1520",
+        "name": "Tunisia",
+        "late_years": "2017-2021",
+        "cirrhosis_late": 1.4375421396096781,
+        "liver_cancer_late": 2.7142346723951256
+      },
+      {
+        "country": "2005",
+        "name": "Anguilla",
+        "late_years": "2019-2019",
+        "cirrhosis_late": 5.778379663142286,
+        "liver_cancer_late": 6.5216486556179065
+      },
+      {
+        "country": "2010",
+        "name": "Antigua and Barbuda",
+        "late_years": "2017-2021",
+        "cirrhosis_late": 3.776795135372968,
+        "liver_cancer_late": 3.3009746606232553
+      },
+      {
+        "country": "2020",
+        "name": "Argentina",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 6.494818036167771,
+        "liver_cancer_late": 3.174770472934186
+      },
+      {
+        "country": "2025",
+        "name": "Aruba",
+        "late_years": "2018-2022",
+        "cirrhosis_late": 6.182595361148839,
+        "liver_cancer_late": 4.897210268586639
+      },
+      {
+        "country": "2030",
+        "name": "Bahamas",
+        "late_years": "2015-2016",
+        "cirrhosis_late": 2.9434012195447603,
+        "liver_cancer_late": 3.8419741606783657
+      },
+      {
+        "country": "2045",
+        "name": "Belize",
+        "late_years": "2018-2022",
+        "cirrhosis_late": 20.457005385015496,
+        "liver_cancer_late": 6.546835674004802
+      },
+      {
+        "country": "2050",
+        "name": "Bermuda",
+        "late_years": "2017-2021",
+        "cirrhosis_late": 3.257578013031914,
+        "liver_cancer_late": 3.9640204354101862
+      },
+      {
+        "country": "2070",
+        "name": "Brazil",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 8.210698644287001,
+        "liver_cancer_late": 4.307385694591434
+      },
+      {
+        "country": "2085",
+        "name": "British Virgin Islands",
+        "late_years": "2017-2020",
+        "cirrhosis_late": 3.6088282035997175,
+        "liver_cancer_late": 3.8375660292780864
+      },
+      {
+        "country": "2090",
+        "name": "Canada",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 6.843708214592283,
+        "liver_cancer_late": 4.335365378894492
+      },
+      {
+        "country": "2110",
+        "name": "Cayman Islands",
+        "late_years": "2017-2018",
+        "cirrhosis_late": 3.402302229218283,
+        "liver_cancer_late": 3.772747380743821
+      },
+      {
+        "country": "2120",
+        "name": "Chile",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 9.756971414991353,
+        "liver_cancer_late": 4.983012089238185
+      },
+      {
+        "country": "2130",
+        "name": "Colombia",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 5.113137900892511,
+        "liver_cancer_late": 3.8684246647778955
+      },
+      {
+        "country": "2140",
+        "name": "Costa Rica",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 6.166393676375778,
+        "liver_cancer_late": 5.934308128174836
+      },
+      {
+        "country": "2150",
+        "name": "Cuba",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 10.222117119729187,
+        "liver_cancer_late": 4.036381155430789
+      },
+      {
+        "country": "2160",
+        "name": "Dominica",
+        "late_years": "2016-2022",
+        "cirrhosis_late": 7.1795504245860355,
+        "liver_cancer_late": 3.38887346580781
+      },
+      {
+        "country": "2170",
+        "name": "Dominican Republic",
+        "late_years": "2018-2022",
+        "cirrhosis_late": 2.0994019424187966,
+        "liver_cancer_late": 3.135716900857374
+      },
+      {
+        "country": "2180",
+        "name": "Ecuador",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 12.8906361898424,
+        "liver_cancer_late": 4.7968306234299645
+      },
+      {
+        "country": "2190",
+        "name": "El Salvador",
+        "late_years": "2015-2018",
+        "cirrhosis_late": 15.183543673352487,
+        "liver_cancer_late": 4.66798425048877
+      },
+      {
+        "country": "2230",
+        "name": "Grenada",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 4.574718452052991,
+        "liver_cancer_late": 3.5171524124759808
+      },
+      {
+        "country": "2250",
+        "name": "Guatemala",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 34.17066167003723,
+        "liver_cancer_late": 16.371770847751915
+      },
+      {
+        "country": "2260",
+        "name": "Guyana",
+        "late_years": "2016-2020",
+        "cirrhosis_late": 18.21707859614379,
+        "liver_cancer_late": 5.680831426246351
+      },
+      {
+        "country": "2290",
+        "name": "Jamaica",
+        "late_years": "2017-2021",
+        "cirrhosis_late": 1.6699846512319105,
+        "liver_cancer_late": 3.651871920990872
+      },
+      {
+        "country": "2310",
+        "name": "Mexico",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 24.57449098885186,
+        "liver_cancer_late": 5.517878366984794
+      },
+      {
+        "country": "2320",
+        "name": "Montserrat",
+        "late_years": "2022-2022",
+        "cirrhosis_late": 16.934982596703637,
+        "liver_cancer_late": 34.508227082011345
+      },
+      {
+        "country": "2340",
+        "name": "Nicaragua",
+        "late_years": "2018-2022",
+        "cirrhosis_late": 17.33688235733648,
+        "liver_cancer_late": 8.154956609058383
+      },
+      {
+        "country": "2350",
+        "name": "Panama",
+        "late_years": "2018-2023",
+        "cirrhosis_late": 7.551592611841707,
+        "liver_cancer_late": 4.0397161827134065
+      },
+      {
+        "country": "2360",
+        "name": "Paraguay",
+        "late_years": "2018-2022",
+        "cirrhosis_late": 7.930349454360735,
+        "liver_cancer_late": 2.763132120377091
+      },
+      {
+        "country": "2370",
+        "name": "Peru",
+        "late_years": "2018-2022",
+        "cirrhosis_late": 14.027675036999359,
+        "liver_cancer_late": 4.942364335948237
+      },
+      {
+        "country": "2380",
+        "name": "Puerto Rico",
+        "late_years": "2016-2023",
+        "cirrhosis_late": 5.069735786355282,
+        "liver_cancer_late": 4.450636728265318
+      },
+      {
+        "country": "2385",
+        "name": "Saint Kitts and Nevis",
+        "late_years": "2018-2022",
+        "cirrhosis_late": 6.14526589614511,
+        "liver_cancer_late": 8.94027716012574
+      },
+      {
+        "country": "2400",
+        "name": "Saint Lucia",
+        "late_years": "2016-2020",
+        "cirrhosis_late": 5.09170197808695,
+        "liver_cancer_late": 2.1266197593085616
+      },
+      {
+        "country": "2420",
+        "name": "Saint Vincent and Grenadines",
+        "late_years": "2018-2022",
+        "cirrhosis_late": 4.891358513077311,
+        "liver_cancer_late": 3.948574229648332
+      },
+      {
+        "country": "2440",
+        "name": "Trinidad and Tobago",
+        "late_years": "2016-2020",
+        "cirrhosis_late": 5.385950877456288,
+        "liver_cancer_late": 2.5448152992110566
+      },
+      {
+        "country": "2445",
+        "name": "Turks and Caicos Islands",
+        "late_years": "2020-2020",
+        "cirrhosis_late": 3.252297131489618,
+        "liver_cancer_late": 1.204227641841291
+      },
+      {
+        "country": "2450",
+        "name": "United States of America",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 10.496672449273088,
+        "liver_cancer_late": 4.659521189217345
+      },
+      {
+        "country": "2455",
+        "name": "Virgin Islands (USA)",
+        "late_years": "2016-2023",
+        "cirrhosis_late": 4.594269272707611,
+        "liver_cancer_late": 2.223833931688771
+      },
+      {
+        "country": "2460",
+        "name": "Uruguay",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 3.461707461403359,
+        "liver_cancer_late": 2.7717340121033573
+      },
+      {
+        "country": "2470",
+        "name": "Venezuela",
+        "late_years": "2015-2016",
+        "cirrhosis_late": 9.343753802980688,
+        "liver_cancer_late": 3.8945389927339993
+      },
+      {
+        "country": "3030",
+        "name": "Brunei Darussalam",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 2.516817812573371,
+        "liver_cancer_late": 7.9146355329651525
+      },
+      {
+        "country": "3080",
+        "name": "Cyprus",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 3.9367347746314394,
+        "liver_cancer_late": 3.8657030074586887
+      },
+      {
+        "country": "3090",
+        "name": "Hong Kong SAR",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 1.956928230915872,
+        "liver_cancer_late": 8.355657340799263
+      },
+      {
+        "country": "3130",
+        "name": "Iran (Islamic Republic of)",
+        "late_years": "2015-2017",
+        "cirrhosis_late": 2.2287531551469715,
+        "liver_cancer_late": 4.655596498404539
+      },
+      {
+        "country": "3140",
+        "name": "Iraq",
+        "late_years": "2015-2016",
+        "cirrhosis_late": 2.4526555376248096,
+        "liver_cancer_late": 4.188680567453214
+      },
+      {
+        "country": "3150",
+        "name": "Israel",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 2.201809922356044,
+        "liver_cancer_late": 2.593879974910957
+      },
+      {
+        "country": "3160",
+        "name": "Japan",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 4.991917450786522,
+        "liver_cancer_late": 5.254421567862272
+      },
+      {
+        "country": "3170",
+        "name": "Jordan",
+        "late_years": "2018-2023",
+        "cirrhosis_late": 1.5554852171142384,
+        "liver_cancer_late": 1.8796764364517884
+      },
+      {
+        "country": "3190",
+        "name": "Kuwait",
+        "late_years": "2018-2024",
+        "cirrhosis_late": 1.8988651358619208,
+        "liver_cancer_late": 3.435720486624848
+      },
+      {
+        "country": "3210",
+        "name": "Lebanon",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 2.1935897198018446,
+        "liver_cancer_late": 2.367632110102228
+      },
+      {
+        "country": "3236",
+        "name": "Malaysia",
+        "late_years": "2016-2020",
+        "cirrhosis_late": 1.8834665082166786,
+        "liver_cancer_late": 4.741264645421104
+      },
+      {
+        "country": "3255",
+        "name": "Maldives",
+        "late_years": "2016-2020",
+        "cirrhosis_late": 0.9236556494806181,
+        "liver_cancer_late": 5.43189637142486
+      },
+      {
+        "country": "3260",
+        "name": "Mongolia",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 24.576210743855036,
+        "liver_cancer_late": 69.54158562148261
+      },
+      {
+        "country": "3285",
+        "name": "Oman",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 1.5621103732733623,
+        "liver_cancer_late": 2.292947230359121
+      },
+      {
+        "country": "3300",
+        "name": "Philippines",
+        "late_years": "2016-2019",
+        "cirrhosis_late": 9.282825044372593,
+        "liver_cancer_late": 8.514324408932602
+      },
+      {
+        "country": "3320",
+        "name": "Qatar",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 2.0759006084761946,
+        "liver_cancer_late": 4.186198069731445
+      },
+      {
+        "country": "3325",
+        "name": "Republic of Korea",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 6.925521803417126,
+        "liver_cancer_late": 10.289021693437824
+      },
+      {
+        "country": "3340",
+        "name": "Saudi Arabia",
+        "late_years": "2021-2024",
+        "cirrhosis_late": 3.6519962665188013,
+        "liver_cancer_late": 5.834056455030577
+      },
+      {
+        "country": "3350",
+        "name": "Singapore",
+        "late_years": "2018-2022",
+        "cirrhosis_late": 2.2481562135311117,
+        "liver_cancer_late": 7.849376371981289
+      },
+      {
+        "country": "3365",
+        "name": "Sri Lanka",
+        "late_years": "2015-2019",
+        "cirrhosis_late": 4.853676549726952,
+        "liver_cancer_late": 3.980473896413151
+      },
+      {
+        "country": "3380",
+        "name": "Thailand",
+        "late_years": "2018-2023",
+        "cirrhosis_late": 9.944213460238487,
+        "liver_cancer_late": 15.600597534912609
+      },
+      {
+        "country": "3400",
+        "name": "Turkey",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 2.5025944593426233,
+        "liver_cancer_late": 2.7745392070992825
+      },
+      {
+        "country": "3405",
+        "name": "United Arab Emirates",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 1.655304988606569,
+        "liver_cancer_late": 3.3213517405881787
+      },
+      {
+        "country": "4007",
+        "name": "Armenia",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 9.585793023638328,
+        "liver_cancer_late": 9.57300681669088
+      },
+      {
+        "country": "4010",
+        "name": "Austria",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 8.447376331443785,
+        "liver_cancer_late": 4.108325267864361
+      },
+      {
+        "country": "4018",
+        "name": "Belarus",
+        "late_years": "2018-2018",
+        "cirrhosis_late": 12.641953045510318,
+        "liver_cancer_late": 2.8692605346976183
+      },
+      {
+        "country": "4020",
+        "name": "Belgium",
+        "late_years": "2018-2022",
+        "cirrhosis_late": 6.648183361349171,
+        "liver_cancer_late": 3.9656851024591235
+      },
+      {
+        "country": "4025",
+        "name": "Bosnia and Herzegovina",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 4.917510876744219,
+        "liver_cancer_late": 5.225154207172185
+      },
+      {
+        "country": "4030",
+        "name": "Bulgaria",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 16.21057278874089,
+        "liver_cancer_late": 4.574619282482553
+      },
+      {
+        "country": "4038",
+        "name": "Croatia",
+        "late_years": "2018-2023",
+        "cirrhosis_late": 12.91830897364699,
+        "liver_cancer_late": 5.384727295707178
+      },
+      {
+        "country": "4045",
+        "name": "Czech Republic",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 13.039509028825316,
+        "liver_cancer_late": 3.676776735133855
+      },
+      {
+        "country": "4050",
+        "name": "Denmark",
+        "late_years": "2018-2022",
+        "cirrhosis_late": 6.73450358983559,
+        "liver_cancer_late": 3.863618116929735
+      },
+      {
+        "country": "4055",
+        "name": "Estonia",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 22.626174105308383,
+        "liver_cancer_late": 4.494612331942219
+      },
+      {
+        "country": "4070",
+        "name": "Finland",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 12.516623957008738,
+        "liver_cancer_late": 4.290150844833399
+      },
+      {
+        "country": "4080",
+        "name": "France",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 5.705897783396518,
+        "liver_cancer_late": 5.693530237209501
+      },
+      {
+        "country": "4084",
+        "name": "Georgia",
+        "late_years": "2019-2024",
+        "cirrhosis_late": 6.478011852835863,
+        "liver_cancer_late": 6.365318117730622
+      },
+      {
+        "country": "4085",
+        "name": "Germany",
+        "late_years": "2016-2020",
+        "cirrhosis_late": 9.032636416944367,
+        "liver_cancer_late": 4.002442531358895
+      },
+      {
+        "country": "4140",
+        "name": "Greece",
+        "late_years": "2018-2022",
+        "cirrhosis_late": 3.221051717035864,
+        "liver_cancer_late": 5.0699883365139655
+      },
+      {
+        "country": "4150",
+        "name": "Hungary",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 18.421635350211215,
+        "liver_cancer_late": 3.9340828101680705
+      },
+      {
+        "country": "4160",
+        "name": "Iceland",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 2.5890092628807158,
+        "liver_cancer_late": 3.6681350355155287
+      },
+      {
+        "country": "4170",
+        "name": "Ireland",
+        "late_years": "2018-2022",
+        "cirrhosis_late": 4.75129193969404,
+        "liver_cancer_late": 4.929615300431704
+      },
+      {
+        "country": "4180",
+        "name": "Italy",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 3.5306407146719927,
+        "liver_cancer_late": 5.054380396504248
+      },
+      {
+        "country": "4182",
+        "name": "Kazakhstan",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 32.79882475791313,
+        "liver_cancer_late": 3.0150624176642267
+      },
+      {
+        "country": "4184",
+        "name": "Kyrgyzstan",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 25.033276227816252,
+        "liver_cancer_late": 6.694960057400644
+      },
+      {
+        "country": "4186",
+        "name": "Latvia",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 16.426807609389954,
+        "liver_cancer_late": 4.670652601729545
+      },
+      {
+        "country": "4188",
+        "name": "Lithuania",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 19.36847821343789,
+        "liver_cancer_late": 4.132476039471173
+      },
+      {
+        "country": "4190",
+        "name": "Luxembourg",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 7.092093833376978,
+        "liver_cancer_late": 4.14763199313374
+      },
+      {
+        "country": "4195",
+        "name": "North Macedonia",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 6.074200759105507,
+        "liver_cancer_late": 5.167846276932835
+      },
+      {
+        "country": "4200",
+        "name": "Malta",
+        "late_years": "2018-2022",
+        "cirrhosis_late": 3.295872570970952,
+        "liver_cancer_late": 3.8013287788302605
+      },
+      {
+        "country": "4207",
+        "name": "Montenegro",
+        "late_years": "2017-2019",
+        "cirrhosis_late": 4.381582968224726,
+        "liver_cancer_late": 4.531272259718834
+      },
+      {
+        "country": "4210",
+        "name": "Netherlands",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 2.9342196958864677,
+        "liver_cancer_late": 3.2178534566832675
+      },
+      {
+        "country": "4220",
+        "name": "Norway",
+        "late_years": "2015-2016",
+        "cirrhosis_late": 2.4078376719623664,
+        "liver_cancer_late": 2.9165014181942723
+      },
+      {
+        "country": "4230",
+        "name": "Poland",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 14.756508381768208,
+        "liver_cancer_late": 2.8639499224851845
+      },
+      {
+        "country": "4240",
+        "name": "Portugal",
+        "late_years": "2016-2022",
+        "cirrhosis_late": 5.864086601358446,
+        "liver_cancer_late": 5.3077433165396
+      },
+      {
+        "country": "4260",
+        "name": "Republic of Moldova",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 54.43919346057369,
+        "liver_cancer_late": 9.399730903727127
+      },
+      {
+        "country": "4270",
+        "name": "Romania",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 26.01239211999304,
+        "liver_cancer_late": 6.825896313779066
+      },
+      {
+        "country": "4273",
+        "name": "Serbia",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 6.000036367653303,
+        "liver_cancer_late": 4.406491312911725
+      },
+      {
+        "country": "4274",
+        "name": "Slovakia",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 20.091123209316656,
+        "liver_cancer_late": 4.016506041057601
+      },
+      {
+        "country": "4276",
+        "name": "Slovenia",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 8.177356493525199,
+        "liver_cancer_late": 5.5492641126241775
+      },
+      {
+        "country": "4280",
+        "name": "Spain",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 4.195161983404119,
+        "liver_cancer_late": 4.647192519642541
+      },
+      {
+        "country": "4290",
+        "name": "Sweden",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 3.75729276204794,
+        "liver_cancer_late": 3.3197857845218217
+      },
+      {
+        "country": "4300",
+        "name": "Switzerland",
+        "late_years": "2019-2023",
+        "cirrhosis_late": 3.5227514529048207,
+        "liver_cancer_late": 3.7075162810158453
+      },
+      {
+        "country": "4301",
+        "name": "Tajikistan",
+        "late_years": "2018-2022",
+        "cirrhosis_late": 16.535849941346846,
+        "liver_cancer_late": 2.5745125816962595
+      },
+      {
+        "country": "4308",
+        "name": "United Kingdom",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 9.687159292737698,
+        "liver_cancer_late": 4.313674953987446
+      },
+      {
+        "country": "4335",
+        "name": "Uzbekistan",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 16.572100269353143,
+        "liver_cancer_late": 3.9784141937295265
+      },
+      {
+        "country": "5020",
+        "name": "Australia",
+        "late_years": "2020-2024",
+        "cirrhosis_late": 4.779074691687339,
+        "liver_cancer_late": 4.712104873334918
+      },
+      {
+        "country": "5070",
+        "name": "Fiji",
+        "late_years": "2019-2019",
+        "cirrhosis_late": 1.2727202529546693,
+        "liver_cancer_late": 7.7209373075792564
+      },
+      {
+        "country": "5150",
+        "name": "New Zealand",
+        "late_years": "2016-2020",
+        "cirrhosis_late": 2.235512361055764,
+        "liver_cancer_late": 3.5350872269890785
+      },
+      {
+        "country": "5195",
+        "name": "Papua New Guinea",
+        "late_years": "2020-2023",
+        "cirrhosis_late": 0.060440803501071096,
+        "liver_cancer_late": 0.5303410565163946
+      }
+    ]
+  },
+  "ishak": {
+    "staging_note": "hcc_inserm_fr_2015 reports METAVIR-grouped background liver fibrosis (F0_F1, F2_F3, F4) under cBioPortal attribute ISHAK_FIBROSIS_SCORE; lihc_tcga reports Ishak 0-6 (0, 1-2, 3-4, 5, 6). Harmonized endpoints: cirrhosis (F4 / Ishak 5-6) vs non-cirrhotic (F0-F3 / Ishak 0-4) and none/minimal fibrosis (F0-F1 / Ishak 0-2).",
+    "raw_etiology_mapping": {
+      "hcc_inserm_fr_2015": {
+        "HCV": "HCV",
+        "Al": "Alcohol",
+        "OTHER": "Other/None",
+        "HBV": "HBV",
+        "HM": "Other/None",
+        "Al. HBV": "HBV",
+        "W/O Etiology": "Other/None",
+        "METAB": "Metabolic",
+        "Al. HCV": "HCV",
+        "Al. HBV HCV": "Viral (HBV/HCV)",
+        "Al. HM": "Alcohol",
+        "HCV METAB": "HCV",
+        "Al. METAB": "Metabolic + Alcohol",
+        "HM METAB": "Metabolic",
+        "Al. HBV METAB": "HBV"
+      },
+      "lihc_tcga": {
+        "No History of Primary Risk Factors": "Other/None",
+        "Alcohol consumption": "Alcohol",
+        "Other": "Other/None",
+        "Hepatitis C": "HCV",
+        "Hepatitis B": "HBV",
+        "None": "Other/None",
+        "Non-Alcoholic Fatty Liver Disease": "Metabolic",
+        "Hemochromatosis": "Other/None",
+        "Alcohol consumption|Non-Alcoholic Fatty Liver Disease": "Metabolic + Alcohol",
+        "Alcohol consumption|Other": "Alcohol",
+        "Alcohol consumption|Hepatitis C": "HCV",
+        "Hepatitis C|Other": "HCV",
+        "Non-Alcoholic Fatty Liver Disease|Other": "Metabolic",
+        "Alpha-1 Antitrypsin Deficiency|Other": "Other/None",
+        "Alcohol consumption|Hepatitis B|Hepatitis C": "Viral (HBV/HCV)",
+        "Hepatitis B|Hepatitis C": "Viral (HBV/HCV)",
+        "Alcohol consumption|Hepatitis B": "HBV",
+        "Alcohol consumption|Hepatitis C|Non-Alcoholic Fatty Liver Disease": "HCV",
+        "Hepatitis B|Non-Alcoholic Fatty Liver Disease": "HBV"
+      }
+    },
+    "hcc_inserm_fr_2015": {
+      "n": 243,
+      "cirrhosis_n": 118,
+      "cirrhosis_pct": 48.559670781893004,
+      "non_cirrhotic_n": 125,
+      "non_cirrhotic_pct": 51.440329218106996,
+      "non_cirrhotic_ci_lo": 45.18298416188187,
+      "non_cirrhotic_ci_hi": 57.652844160249714,
+      "minimal_fibrosis_n": 79,
+      "minimal_fibrosis_pct": 32.510288065843625,
+      "minimal_fibrosis_ci_lo": 26.932700065564084,
+      "minimal_fibrosis_ci_hi": 38.6322417371239,
+      "raw_fibrosis_distribution": {
+        "F4": {
+          "n": 118,
+          "pct": 48.559670781893004
+        },
+        "F0_F1": {
+          "n": 79,
+          "pct": 32.510288065843625
+        },
+        "F2_F3": {
+          "n": 46,
+          "pct": 18.930041152263374
+        }
+      },
+      "harmonized_fibrosis_distribution": {
+        "Cirrhosis (F4 / Ishak 5-6)": {
+          "n": 118,
+          "pct": 48.559670781893004
+        },
+        "None/Minimal (F0-F1 / Ishak 0-2)": {
+          "n": 79,
+          "pct": 32.510288065843625
+        },
+        "Moderate/Bridging (F2-F3 / Ishak 3-4)": {
+          "n": 46,
+          "pct": 18.930041152263374
+        }
+      },
+      "by_etiology_group": {
+        "Metabolic / MetALD": {
+          "n": 41,
+          "cirrhosis_n": 11,
+          "non_cirrhotic_n": 30,
+          "non_cirrhotic_pct": 73.17073170731707,
+          "non_cirrhotic_ci_lo": 58.066466892923366,
+          "non_cirrhotic_ci_hi": 84.30503595218832,
+          "minimal_fibrosis_n": 23,
+          "minimal_fibrosis_pct": 56.09756097560976,
+          "minimal_fibrosis_ci_lo": 41.040527222106086,
+          "minimal_fibrosis_ci_hi": 70.10986826344964
+        },
+        "Alcohol": {
+          "n": 60,
+          "cirrhosis_n": 26,
+          "non_cirrhotic_n": 34,
+          "non_cirrhotic_pct": 56.666666666666664,
+          "non_cirrhotic_ci_lo": 44.103438776125564,
+          "non_cirrhotic_ci_hi": 68.42760319531324,
+          "minimal_fibrosis_n": 19,
+          "minimal_fibrosis_pct": 31.666666666666664,
+          "minimal_fibrosis_ci_lo": 21.30586755236652,
+          "minimal_fibrosis_ci_hi": 44.23376702617677
+        },
+        "Viral (HBV/HCV)": {
+          "n": 96,
+          "cirrhosis_n": 69,
+          "non_cirrhotic_n": 27,
+          "non_cirrhotic_pct": 28.125,
+          "non_cirrhotic_ci_lo": 20.107410838369372,
+          "non_cirrhotic_ci_hi": 37.82589613040394,
+          "minimal_fibrosis_n": 12,
+          "minimal_fibrosis_pct": 12.5,
+          "minimal_fibrosis_ci_lo": 7.297200959924269,
+          "minimal_fibrosis_ci_hi": 20.58846812940141
+        },
+        "Other/None": {
+          "n": 46,
+          "cirrhosis_n": 12,
+          "non_cirrhotic_n": 34,
+          "non_cirrhotic_pct": 73.91304347826086,
+          "non_cirrhotic_ci_lo": 59.7408464719844,
+          "non_cirrhotic_ci_hi": 84.3991135543574,
+          "minimal_fibrosis_n": 25,
+          "minimal_fibrosis_pct": 54.347826086956516,
+          "minimal_fibrosis_ci_lo": 40.18018105980127,
+          "minimal_fibrosis_ci_hi": 67.84526621771542
+        }
+      },
+      "by_etiology_fine": {
+        "Alcohol": {
+          "n": 60,
+          "cirrhosis_n": 26,
+          "non_cirrhotic_n": 34,
+          "non_cirrhotic_pct": 56.666666666666664,
+          "non_cirrhotic_ci_lo": 44.103438776125564,
+          "non_cirrhotic_ci_hi": 68.42760319531324,
+          "minimal_fibrosis_n": 19,
+          "minimal_fibrosis_pct": 31.666666666666664
+        },
+        "HBV": {
+          "n": 31,
+          "cirrhosis_n": 20,
+          "non_cirrhotic_n": 11,
+          "non_cirrhotic_pct": 35.483870967741936,
+          "non_cirrhotic_ci_lo": 21.116659093865405,
+          "non_cirrhotic_ci_hi": 53.05204593563113,
+          "minimal_fibrosis_n": 4,
+          "minimal_fibrosis_pct": 12.903225806451612
+        },
+        "HCV": {
+          "n": 61,
+          "cirrhosis_n": 46,
+          "non_cirrhotic_n": 15,
+          "non_cirrhotic_pct": 24.59016393442623,
+          "non_cirrhotic_ci_lo": 15.50665770122629,
+          "non_cirrhotic_ci_hi": 36.68442410998928,
+          "minimal_fibrosis_n": 7,
+          "minimal_fibrosis_pct": 11.475409836065573
+        },
+        "Metabolic": {
+          "n": 22,
+          "cirrhosis_n": 2,
+          "non_cirrhotic_n": 20,
+          "non_cirrhotic_pct": 90.9090909090909,
+          "non_cirrhotic_ci_lo": 72.18505315839417,
+          "non_cirrhotic_ci_hi": 97.47045710090046,
+          "minimal_fibrosis_n": 15,
+          "minimal_fibrosis_pct": 68.18181818181817
+        },
+        "Metabolic + Alcohol": {
+          "n": 19,
+          "cirrhosis_n": 9,
+          "non_cirrhotic_n": 10,
+          "non_cirrhotic_pct": 52.63157894736842,
+          "non_cirrhotic_ci_lo": 31.70780924511316,
+          "non_cirrhotic_ci_hi": 72.67019483882042,
+          "minimal_fibrosis_n": 8,
+          "minimal_fibrosis_pct": 42.10526315789473
+        },
+        "Other/None": {
+          "n": 46,
+          "cirrhosis_n": 12,
+          "non_cirrhotic_n": 34,
+          "non_cirrhotic_pct": 73.91304347826086,
+          "non_cirrhotic_ci_lo": 59.7408464719844,
+          "non_cirrhotic_ci_hi": 84.3991135543574,
+          "minimal_fibrosis_n": 25,
+          "minimal_fibrosis_pct": 54.347826086956516
+        },
+        "Viral (HBV/HCV)": {
+          "n": 4,
+          "cirrhosis_n": 3,
+          "non_cirrhotic_n": 1,
+          "non_cirrhotic_pct": 25.0,
+          "non_cirrhotic_ci_lo": 4.558726080970055,
+          "non_cirrhotic_ci_hi": 69.93581574175981,
+          "minimal_fibrosis_n": 1,
+          "minimal_fibrosis_pct": 25.0
+        }
+      },
+      "chi2_p_across_etiology_groups": 2.1109391558889325e-08,
+      "fisher_p_metabolic_vs_viral": 1.3678788097198609e-06,
+      "fisher_p_metabolic_vs_alcohol": 0.09855933695832159,
+      "age_cirrhosis_median_iqr": [
+        56.0,
+        63.0,
+        69.0
+      ],
+      "age_non_cirrhotic_median_iqr": [
+        57.0,
+        67.0,
+        73.0
+      ],
+      "age_p_mann_whitney": 0.05901085889787471,
+      "male_pct_cirrhosis": 83.05084745762711,
+      "male_pct_non_cirrhotic": 77.60000000000001,
+      "sex_p_fisher": 0.3344976393482645,
+      "tumor_size_mm": {
+        "cirrhosis_median_iqr_mm": [
+          25.5,
+          35.0,
+          60.0
+        ],
+        "non_cirrhotic_median_iqr_mm": [
+          48.0,
+          80.0,
+          120.0
+        ],
+        "p_mann_whitney": 5.081806083568694e-14
+      }
+    },
+    "lihc_tcga": {
+      "n": 218,
+      "cirrhosis_n": 81,
+      "cirrhosis_pct": 37.15596330275229,
+      "non_cirrhotic_n": 137,
+      "non_cirrhotic_pct": 62.84403669724771,
+      "non_cirrhotic_ci_lo": 56.25896911756188,
+      "non_cirrhotic_ci_hi": 68.98428356284111,
+      "minimal_fibrosis_n": 107,
+      "minimal_fibrosis_pct": 49.08256880733945,
+      "minimal_fibrosis_ci_lo": 42.51998545419075,
+      "minimal_fibrosis_ci_hi": 55.676925068637594,
+      "raw_fibrosis_distribution": {
+        "0 - No Fibrosis": {
+          "n": 76,
+          "pct": 34.862385321100916
+        },
+        "6 - Established Cirrhosis": {
+          "n": 72,
+          "pct": 33.02752293577982
+        },
+        "1,2 - Portal Fibrosis": {
+          "n": 31,
+          "pct": 14.220183486238533
+        },
+        "3,4 - Fibrous Speta": {
+          "n": 30,
+          "pct": 13.761467889908257
+        },
+        "5 - Nodular Formation and Incomplete Cirrhosis": {
+          "n": 9,
+          "pct": 4.128440366972478
+        }
+      },
+      "harmonized_fibrosis_distribution": {
+        "None/Minimal (F0-F1 / Ishak 0-2)": {
+          "n": 107,
+          "pct": 49.08256880733945
+        },
+        "Cirrhosis (F4 / Ishak 5-6)": {
+          "n": 81,
+          "pct": 37.15596330275229
+        },
+        "Moderate/Bridging (F2-F3 / Ishak 3-4)": {
+          "n": 30,
+          "pct": 13.761467889908257
+        }
+      },
+      "by_etiology_group": {
+        "Metabolic / MetALD": {
+          "n": 16,
+          "cirrhosis_n": 7,
+          "non_cirrhotic_n": 9,
+          "non_cirrhotic_pct": 56.25,
+          "non_cirrhotic_ci_lo": 33.1785563988119,
+          "non_cirrhotic_ci_hi": 76.90134759450766,
+          "minimal_fibrosis_n": 9,
+          "minimal_fibrosis_pct": 56.25,
+          "minimal_fibrosis_ci_lo": 33.1785563988119,
+          "minimal_fibrosis_ci_hi": 76.90134759450766
+        },
+        "Alcohol": {
+          "n": 25,
+          "cirrhosis_n": 7,
+          "non_cirrhotic_n": 18,
+          "non_cirrhotic_pct": 72.0,
+          "non_cirrhotic_ci_lo": 52.423394809638424,
+          "non_cirrhotic_ci_hi": 85.71614614904344,
+          "minimal_fibrosis_n": 14,
+          "minimal_fibrosis_pct": 56.00000000000001,
+          "minimal_fibrosis_ci_lo": 37.06733186979878,
+          "minimal_fibrosis_ci_hi": 73.33436111893266
+        },
+        "Viral (HBV/HCV)": {
+          "n": 108,
+          "cirrhosis_n": 55,
+          "non_cirrhotic_n": 53,
+          "non_cirrhotic_pct": 49.074074074074076,
+          "non_cirrhotic_ci_lo": 39.84089129832509,
+          "non_cirrhotic_ci_hi": 58.37086307157594,
+          "minimal_fibrosis_n": 29,
+          "minimal_fibrosis_pct": 26.851851851851855,
+          "minimal_fibrosis_ci_lo": 19.394901389668973,
+          "minimal_fibrosis_ci_hi": 35.898957857856814
+        },
+        "Other/None": {
+          "n": 69,
+          "cirrhosis_n": 12,
+          "non_cirrhotic_n": 57,
+          "non_cirrhotic_pct": 82.6086956521739,
+          "non_cirrhotic_ci_lo": 72.01637386871083,
+          "non_cirrhotic_ci_hi": 89.76163103200318,
+          "minimal_fibrosis_n": 55,
+          "minimal_fibrosis_pct": 79.71014492753623,
+          "minimal_fibrosis_ci_lo": 68.77595975522071,
+          "minimal_fibrosis_ci_hi": 87.5106669320965
+        }
+      },
+      "by_etiology_fine": {
+        "Alcohol": {
+          "n": 25,
+          "cirrhosis_n": 7,
+          "non_cirrhotic_n": 18,
+          "non_cirrhotic_pct": 72.0,
+          "non_cirrhotic_ci_lo": 52.423394809638424,
+          "non_cirrhotic_ci_hi": 85.71614614904344,
+          "minimal_fibrosis_n": 14,
+          "minimal_fibrosis_pct": 56.00000000000001
+        },
+        "HBV": {
+          "n": 74,
+          "cirrhosis_n": 35,
+          "non_cirrhotic_n": 39,
+          "non_cirrhotic_pct": 52.702702702702695,
+          "non_cirrhotic_ci_lo": 41.47735676194863,
+          "non_cirrhotic_ci_hi": 63.66129307915197,
+          "minimal_fibrosis_n": 19,
+          "minimal_fibrosis_pct": 25.675675675675674
+        },
+        "HCV": {
+          "n": 31,
+          "cirrhosis_n": 18,
+          "non_cirrhotic_n": 13,
+          "non_cirrhotic_pct": 41.935483870967744,
+          "non_cirrhotic_ci_lo": 26.415543067312232,
+          "non_cirrhotic_ci_hi": 59.23373750463029,
+          "minimal_fibrosis_n": 9,
+          "minimal_fibrosis_pct": 29.03225806451613
+        },
+        "Metabolic": {
+          "n": 12,
+          "cirrhosis_n": 7,
+          "non_cirrhotic_n": 5,
+          "non_cirrhotic_pct": 41.66666666666667,
+          "non_cirrhotic_ci_lo": 19.326031365875664,
+          "non_cirrhotic_ci_hi": 68.04886874504503,
+          "minimal_fibrosis_n": 5,
+          "minimal_fibrosis_pct": 41.66666666666667
+        },
+        "Metabolic + Alcohol": {
+          "n": 4,
+          "cirrhosis_n": 0,
+          "non_cirrhotic_n": 4,
+          "non_cirrhotic_pct": 100.0,
+          "non_cirrhotic_ci_lo": 51.01091635454027,
+          "non_cirrhotic_ci_hi": 100.0,
+          "minimal_fibrosis_n": 4,
+          "minimal_fibrosis_pct": 100.0
+        },
+        "Other/None": {
+          "n": 69,
+          "cirrhosis_n": 12,
+          "non_cirrhotic_n": 57,
+          "non_cirrhotic_pct": 82.6086956521739,
+          "non_cirrhotic_ci_lo": 72.01637386871083,
+          "non_cirrhotic_ci_hi": 89.76163103200318,
+          "minimal_fibrosis_n": 55,
+          "minimal_fibrosis_pct": 79.71014492753623
+        },
+        "Viral (HBV/HCV)": {
+          "n": 3,
+          "cirrhosis_n": 2,
+          "non_cirrhotic_n": 1,
+          "non_cirrhotic_pct": 33.33333333333333,
+          "non_cirrhotic_ci_lo": 6.149194472039621,
+          "non_cirrhotic_ci_hi": 79.23403991979522,
+          "minimal_fibrosis_n": 1,
+          "minimal_fibrosis_pct": 33.33333333333333
+        }
+      },
+      "chi2_p_across_etiology_groups": 8.252770453125775e-05,
+      "fisher_p_metabolic_vs_viral": 0.7896377204065934,
+      "fisher_p_metabolic_vs_alcohol": 0.3321790973214602,
+      "age_cirrhosis_median_iqr": [
+        51.0,
+        58.5,
+        67.25
+      ],
+      "age_non_cirrhotic_median_iqr": [
+        53.0,
+        64.0,
+        71.0
+      ],
+      "age_p_mann_whitney": 0.036764197365246276,
+      "male_pct_cirrhosis": 77.77777777777779,
+      "male_pct_non_cirrhotic": 62.04379562043796,
+      "sex_p_fisher": 0.016922001415261054,
+      "tumor_size_mm": null
+    },
+    "pooled": {
+      "n": 461,
+      "cirrhosis_n": 199,
+      "cirrhosis_pct": 43.16702819956616,
+      "non_cirrhotic_n": 262,
+      "non_cirrhotic_pct": 56.83297180043384,
+      "non_cirrhotic_ci_lo": 52.27346123095097,
+      "non_cirrhotic_ci_hi": 61.27954674725981,
+      "minimal_fibrosis_n": 186,
+      "minimal_fibrosis_pct": 40.3470715835141,
+      "minimal_fibrosis_ci_lo": 35.96630787260868,
+      "minimal_fibrosis_ci_hi": 44.88737926928403,
+      "raw_fibrosis_distribution": {
+        "F4": {
+          "n": 118,
+          "pct": 25.59652928416486
+        },
+        "F0_F1": {
+          "n": 79,
+          "pct": 17.136659436008678
+        },
+        "0 - No Fibrosis": {
+          "n": 76,
+          "pct": 16.48590021691974
+        },
+        "6 - Established Cirrhosis": {
+          "n": 72,
+          "pct": 15.61822125813449
+        },
+        "F2_F3": {
+          "n": 46,
+          "pct": 9.97830802603037
+        },
+        "1,2 - Portal Fibrosis": {
+          "n": 31,
+          "pct": 6.724511930585683
+        },
+        "3,4 - Fibrous Speta": {
+          "n": 30,
+          "pct": 6.507592190889371
+        },
+        "5 - Nodular Formation and Incomplete Cirrhosis": {
+          "n": 9,
+          "pct": 1.9522776572668112
+        }
+      },
+      "harmonized_fibrosis_distribution": {
+        "Cirrhosis (F4 / Ishak 5-6)": {
+          "n": 199,
+          "pct": 43.16702819956616
+        },
+        "None/Minimal (F0-F1 / Ishak 0-2)": {
+          "n": 186,
+          "pct": 40.3470715835141
+        },
+        "Moderate/Bridging (F2-F3 / Ishak 3-4)": {
+          "n": 76,
+          "pct": 16.48590021691974
+        }
+      },
+      "by_etiology_group": {
+        "Metabolic / MetALD": {
+          "n": 57,
+          "cirrhosis_n": 18,
+          "non_cirrhotic_n": 39,
+          "non_cirrhotic_pct": 68.42105263157895,
+          "non_cirrhotic_ci_lo": 55.52022530213656,
+          "non_cirrhotic_ci_hi": 78.99571236117475,
+          "minimal_fibrosis_n": 32,
+          "minimal_fibrosis_pct": 56.14035087719298,
+          "minimal_fibrosis_ci_lo": 43.2780094542315,
+          "minimal_fibrosis_ci_hi": 68.22730310020559
+        },
+        "Alcohol": {
+          "n": 85,
+          "cirrhosis_n": 33,
+          "non_cirrhotic_n": 52,
+          "non_cirrhotic_pct": 61.1764705882353,
+          "non_cirrhotic_ci_lo": 50.54771123296356,
+          "non_cirrhotic_ci_hi": 70.83870030531058,
+          "minimal_fibrosis_n": 33,
+          "minimal_fibrosis_pct": 38.82352941176471,
+          "minimal_fibrosis_ci_lo": 29.16129969468941,
+          "minimal_fibrosis_ci_hi": 49.45228876703644
+        },
+        "Viral (HBV/HCV)": {
+          "n": 204,
+          "cirrhosis_n": 124,
+          "non_cirrhotic_n": 80,
+          "non_cirrhotic_pct": 39.21568627450981,
+          "non_cirrhotic_ci_lo": 32.774468843995706,
+          "non_cirrhotic_ci_hi": 46.05554887736805,
+          "minimal_fibrosis_n": 41,
+          "minimal_fibrosis_pct": 20.098039215686274,
+          "minimal_fibrosis_ci_lo": 15.174739945999036,
+          "minimal_fibrosis_ci_hi": 26.126672826873182
+        },
+        "Other/None": {
+          "n": 115,
+          "cirrhosis_n": 24,
+          "non_cirrhotic_n": 91,
+          "non_cirrhotic_pct": 79.13043478260869,
+          "non_cirrhotic_ci_lo": 70.82217101416812,
+          "non_cirrhotic_ci_hi": 85.55546071878493,
+          "minimal_fibrosis_n": 80,
+          "minimal_fibrosis_pct": 69.56521739130434,
+          "minimal_fibrosis_ci_lo": 60.6359859086116,
+          "minimal_fibrosis_ci_hi": 77.22958764337179
+        }
+      },
+      "by_etiology_fine": {
+        "Alcohol": {
+          "n": 85,
+          "cirrhosis_n": 33,
+          "non_cirrhotic_n": 52,
+          "non_cirrhotic_pct": 61.1764705882353,
+          "non_cirrhotic_ci_lo": 50.54771123296356,
+          "non_cirrhotic_ci_hi": 70.83870030531058,
+          "minimal_fibrosis_n": 33,
+          "minimal_fibrosis_pct": 38.82352941176471
+        },
+        "HBV": {
+          "n": 105,
+          "cirrhosis_n": 55,
+          "non_cirrhotic_n": 50,
+          "non_cirrhotic_pct": 47.61904761904761,
+          "non_cirrhotic_ci_lo": 38.32000199522678,
+          "non_cirrhotic_ci_hi": 57.086160275864216,
+          "minimal_fibrosis_n": 23,
+          "minimal_fibrosis_pct": 21.904761904761905
+        },
+        "HCV": {
+          "n": 92,
+          "cirrhosis_n": 64,
+          "non_cirrhotic_n": 28,
+          "non_cirrhotic_pct": 30.434782608695656,
+          "non_cirrhotic_ci_lo": 21.973694109553996,
+          "non_cirrhotic_ci_hi": 40.46427329727468,
+          "minimal_fibrosis_n": 16,
+          "minimal_fibrosis_pct": 17.391304347826086
+        },
+        "Metabolic": {
+          "n": 34,
+          "cirrhosis_n": 9,
+          "non_cirrhotic_n": 25,
+          "non_cirrhotic_pct": 73.52941176470588,
+          "non_cirrhotic_ci_lo": 56.88285871705534,
+          "non_cirrhotic_ci_hi": 85.39880932278825,
+          "minimal_fibrosis_n": 20,
+          "minimal_fibrosis_pct": 58.82352941176471
+        },
+        "Metabolic + Alcohol": {
+          "n": 23,
+          "cirrhosis_n": 9,
+          "non_cirrhotic_n": 14,
+          "non_cirrhotic_pct": 60.86956521739131,
+          "non_cirrhotic_ci_lo": 40.78552239138171,
+          "non_cirrhotic_ci_hi": 77.84237720752205,
+          "minimal_fibrosis_n": 12,
+          "minimal_fibrosis_pct": 52.17391304347826
+        },
+        "Other/None": {
+          "n": 115,
+          "cirrhosis_n": 24,
+          "non_cirrhotic_n": 91,
+          "non_cirrhotic_pct": 79.13043478260869,
+          "non_cirrhotic_ci_lo": 70.82217101416812,
+          "non_cirrhotic_ci_hi": 85.55546071878493,
+          "minimal_fibrosis_n": 80,
+          "minimal_fibrosis_pct": 69.56521739130434
+        },
+        "Viral (HBV/HCV)": {
+          "n": 7,
+          "cirrhosis_n": 5,
+          "non_cirrhotic_n": 2,
+          "non_cirrhotic_pct": 28.57142857142857,
+          "non_cirrhotic_ci_lo": 8.221892400405679,
+          "non_cirrhotic_ci_hi": 64.10655481673808,
+          "minimal_fibrosis_n": 2,
+          "minimal_fibrosis_pct": 28.57142857142857
+        }
+      },
+      "chi2_p_across_etiology_groups": 1.937893010237983e-11,
+      "fisher_p_metabolic_vs_viral": 0.0001400691950728666,
+      "fisher_p_metabolic_vs_alcohol": 0.475690521148891,
+      "age_cirrhosis_median_iqr": [
+        53.0,
+        62.0,
+        68.0
+      ],
+      "age_non_cirrhotic_median_iqr": [
+        55.0,
+        65.0,
+        73.0
+      ],
+      "age_p_mann_whitney": 0.013864787581114599,
+      "male_pct_cirrhosis": 80.90452261306532,
+      "male_pct_non_cirrhotic": 69.46564885496184,
+      "sex_p_fisher": 0.006920297052171835,
+      "tumor_size_mm": {
+        "cirrhosis_median_iqr_mm": [
+          25.5,
+          35.0,
+          60.0
+        ],
+        "non_cirrhotic_median_iqr_mm": [
+          48.0,
+          80.0,
+          120.0
+        ],
+        "p_mann_whitney": 5.081806083568694e-14
+      }
+    }
+  },
+  "provenance": [
+    {
+      "file": "validation/who_mortality/pop",
+      "bytes": 1807713,
+      "sha256": "2cfe7c8d615c775f7d9d1b04dffb56bafac0f9c63cc897ad7682d5b4b8a20ab6",
+      "rows": 10443
+    },
+    {
+      "file": "validation/who_mortality/un_wpp2024/WPP2024_PopulationByAge5GroupSex_Medium.csv.gz",
+      "bytes": 29948947,
+      "sha256": "a04d7d1486a5eb2832cc812d599448f0a71e8ac9e1e7e6fa4066673d6a2487cd",
+      "rows": 1759905,
+      "country_years_filled": 3857
+    },
+    {
+      "file": "validation/who_mortality/Morticd10_part1",
+      "bytes": 91794307,
+      "sha256": "0b572e2bdb4e61181261cca748eb63d1b3b9998c842aea9be5b99baf003712de",
+      "rows": 1022017
+    },
+    {
+      "file": "validation/who_mortality/Morticd10_part2",
+      "bytes": 86058146,
+      "sha256": "0381ae46a91c08c6696a394bd970e1cf0a1dfbd32cdc48c834f175aa1f4319e4",
+      "rows": 958647
+    },
+    {
+      "file": "validation/who_mortality/Morticd10_part3",
+      "bytes": 94075394,
+      "sha256": "1f82abb5ec7592daf82528cfbcfbed6dc65cfa71d99c039080de1aab6829be7a",
+      "rows": 1045687
+    },
+    {
+      "file": "validation/who_mortality/Morticd10_part4",
+      "bytes": 79866645,
+      "sha256": "2b1a481fdbc5a61ab46ade22d7f4cb0a3c7012b1dd9021c5cf627934915c3632",
+      "rows": 889005
+    },
+    {
+      "file": "validation/who_mortality/Morticd10_part5",
+      "bytes": 80590612,
+      "sha256": "bff5e1e0d7ee8729b5dee5d454d4b32b4a4685cad17e637178dab6e07e0f45c2",
+      "rows": 899540
+    },
+    {
+      "file": "validation/who_mortality/Morticd10_part6",
+      "bytes": 61549009,
+      "sha256": "6cc2b337da8464dc7a1d6d0ad9c0dff950a8395488655a7939ba416a27ebd56f",
+      "rows": 685216
+    },
+    {
+      "file": "validation/cbioportal_clinical/hcc_inserm_fr_2015_PATIENT_clinical.json",
+      "bytes": 693658,
+      "sha256": "b2e2ad8b2dfbaae686f42e1a42995f7a62ad0f01374d59789fca10e784bbdae8",
+      "rows": 1673
+    },
+    {
+      "file": "validation/cbioportal_clinical/lihc_tcga_PATIENT_clinical.json",
+      "bytes": 10719443,
+      "sha256": "953b9552cf6657e2bbf4f1bba33e51c405a0de2018e33492aceb732dbd95e1f0",
+      "rows": 21412
+    }
+  ]
+}
