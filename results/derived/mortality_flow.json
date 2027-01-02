@@ -1,0 +1,41 @@
+{
+  "linked_records": 92062,
+  "eligible_linked": 53255,
+  "eligible_deaths": 9104,
+  "age_ge20": 49421,
+  "mec_examined": 47056,
+  "non_pregnant": 45643,
+  "complete_nit_components": 41763,
+  "with_followup": 41763,
+  "positive_weight_final": 41763,
+  "deaths_final": 6997,
+  "cause_counts_final": {
+    "alive": 34766,
+    "cardiovascular": 2190,
+    "residual": 1821,
+    "cancer": 1554,
+    "other_leading": 1167,
+    "diabetes": 265
+  },
+  "ucod_counts_final": {
+    "1": 1803,
+    "2": 1554,
+    "3": 394,
+    "4": 211,
+    "5": 387,
+    "6": 266,
+    "7": 265,
+    "8": 143,
+    "9": 153,
+    "10": 1821
+  },
+  "median_followup_months": 119.0,
+  "max_followup_months": 249.0,
+  "person_years": 432897.4166666667,
+  "phenotype_counts": {
+    "concordant_low": 21605,
+    "concordant_pos": 11703,
+    "fib4_low_safe_pos": 7284,
+    "fib4_pos_safe_low": 1171
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "2017-2020": {
+    "lux_records": 10409,
+    "complete_vcte_all_ages": 9023,
+    "adults_ge20": 7396,
+    "non_pregnant": 7396,
+    "with_fib4_labs": 6879,
+    "reliable_iqrm": 6879,
+    "primary_all_nits": 6826,
+    "fasting_subsample_primary": 3328
+  },
+  "2021-2023": {
+    "lux_records": 7199,
+    "complete_vcte_all_ages": 6280,
+    "adults_ge20": 5277,
+    "non_pregnant": 5277,
+    "with_fib4_labs": 4741,
+    "reliable_iqrm": 4741,
+    "primary_all_nits": 4714,
+    "fasting_subsample_primary": 2471
+  }
+}

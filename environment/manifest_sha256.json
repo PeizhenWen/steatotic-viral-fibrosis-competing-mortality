@@ -1,0 +1,110 @@
+{
+  ".gitignore": {
+    "bytes": 59,
+    "sha256": "4553b7c45a8645d33667d9db5d4c980c208dce51e370f862e9a3b2bea9fb714c"
+  },
+  "LICENSE": {
+    "bytes": 1074,
+    "sha256": "17aaa8cdbacd6fa824b47eaec5bf10b305eee48d8e9b158444809891d0075e02"
+  },
+  "README.md": {
+    "bytes": 4096,
+    "sha256": "917a5fce511a1806b36f328539e6a4c742452e15d8e93475b5af3e5e03164af2"
+  },
+  "code/stage1a_download_companion_xpt.py": {
+    "bytes": 3827,
+    "sha256": "bf85e07a0b618dfa06faa443c62a492b900b666b7be6daad3e50e94056c3f796"
+  },
+  "code/stage1b_build_vcte_analytic.py": {
+    "bytes": 10838,
+    "sha256": "6685e784b00d4db5674f18b09de8fa02c2f8f3a4b6fa0d5a6617d2a9580b88af"
+  },
+  "code/stage1c_build_mortality_cohort.py": {
+    "bytes": 8207,
+    "sha256": "74f92a2c0322651d062436f4770f91369c20beb432c2de0067f3a2ec945aa74c"
+  },
+  "code/stage2a_module12_diagnostic_drift.py": {
+    "bytes": 39188,
+    "sha256": "a9b4e5134d5a484005685a45ec5acd50a46ac7775c75b58cf6d72d504002c96e"
+  },
+  "code/stage2b_module3_mortality.R": {
+    "bytes": 34841,
+    "sha256": "07fcd025720e228d7f695028c8180d3e181adbd715de6eb06884a1d30035c73e"
+  },
+  "code/stage2c_freeze_master.py": {
+    "bytes": 5501,
+    "sha256": "6eaf5fdced1bdbd4d713a5570f48a4b7b4d752169acbb649db450e8a68c60e2a"
+  },
+  "code/stage2d_strict_equal_capacity_jkn.R": {
+    "bytes": 5868,
+    "sha256": "c4495a37c420bf7047c3dea540fa32a36879f568760028c7853024d72d64c2fe"
+  },
+  "code/stage2d_strict_equal_capacity_jkn.py": {
+    "bytes": 11369,
+    "sha256": "ac0b74aa831ec6bfd51e4034059f123474ed78bd4ba5af6cd2a7c432a732c86e"
+  },
+  "code/stage2e_fasting_nfs_asian_equity_sensitivity.py": {
+    "bytes": 17536,
+    "sha256": "740a057daab1851348cce069c4fabdd283e1c3819bf96cc81598064c850a87ab"
+  },
+  "code/stage2f_clinical_cohort_probe_dca_sensitivity.py": {
+    "bytes": 30778,
+    "sha256": "ace381d81bfb6276e0e0fe7f320ea8e2594c26d4549b5575660c94831325cb2e"
+  },
+  "code/stage3a_generate_figures.py": {
+    "bytes": 40060,
+    "sha256": "9fea64a06d382134f4ee4b0445d00c36e343d236b299701a1d8958f9d4ee73c3"
+  },
+  "code/survey_utils.py": {
+    "bytes": 6256,
+    "sha256": "339327a3dddfc04be23e3410c97cd2a83d11afbd2acf2ee53d2e7e3bdc204e24"
+  },
+  "code/tnr_nogrid_mpl.py": {
+    "bytes": 2109,
+    "sha256": "f793e6a81c4f96b9caf95abe894611d5ed47619a53161271663689e6f0b0cca2"
+  },
+  "environment/python_environment.txt": {
+    "bytes": 351,
+    "sha256": "8c2c28eb385baeb49a829de4d2ea7413aedd05e294b0e8be36404d0c6dd7955a"
+  },
+  "environment/r_session_info.txt": {
+    "bytes": 473,
+    "sha256": "9b8d336f300d0428f932cd32f064a1e6363fdcc1d6bccf247055d8f723703611"
+  },
+  "results/clinical_cohort_probe_dca_sensitivity.json": {
+    "bytes": 378653,
+    "sha256": "192f12979aa6a04324df40457c9f3f9568f46fee0a44bab88dd84f08309090b2"
+  },
+  "results/derived/mortality_flow.json": {
+    "bytes": 868,
+    "sha256": "f47600ae9910204225e504eb80301521d1ce79c42dfb8d3bd7c6e1fb69f89501"
+  },
+  "results/derived/vcte_flow.json": {
+    "bytes": 517,
+    "sha256": "48f0ae922361963a8ffa15bbe96100b1dfd735eea08aa2e4680317996cec3581"
+  },
+  "results/fasting_nfs_asian_equity_sensitivity.json": {
+    "bytes": 53477,
+    "sha256": "60a28659f3e3013c15422d446211bdd16d26543ebf3b7e1293d8df8ea5cb489a"
+  },
+  "results/master_results.json": {
+    "bytes": 1965286,
+    "sha256": "de0bfe2d46ef502da81782ab326fb3aa7c75a2272a038b179aaf6092a02ff131"
+  },
+  "results/module12_results.json": {
+    "bytes": 1015967,
+    "sha256": "f96590368a05ce973d30137f2e7c22a5a596995ee4b93e857d9a0e3c21b98190"
+  },
+  "results/module3_results.json": {
+    "bytes": 353348,
+    "sha256": "d3b340e8da0f86ab945c3f617efb4a75559a0ee14f337a060807fd39f118b901"
+  },
+  "results/strict_equal_capacity_jkn.json": {
+    "bytes": 170768,
+    "sha256": "293c4f6ae214f9bdaad6b722157ba35a3e2a86c11b733f303e83ce08c192f45f"
+  },
+  "results/strict_equal_capacity_r_crosscheck.json": {
+    "bytes": 19601,
+    "sha256": "5c7cef5d5608629991d288336211f0a72b86867e4d3300c9f4f7839cb89ac455"
+  }
+}
